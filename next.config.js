@@ -32,6 +32,7 @@ const nextConfig = {
             { source: '/blog/glosario-fundamental-analitica-de-datos', destination: '/blog/glosario-maestro-analitica-de-datos', permanent: true },
             { source: '/blog/glosario-de-herramientas-y-terminos-de-analitica', destination: '/blog/glosario-maestro-analitica-de-datos', permanent: true },
             { source: '/blog/glosario-completo-terminos-analisis-de-datos', destination: '/blog/glosario-maestro-analitica-de-datos', permanent: true },
+            { source: '/blog/working-with-stakeholders-y-gestion-del-foco', destination: '/blog/gestion-de-expectativas-con-stakeholders', permanent: true },
         ];
     },
 };
