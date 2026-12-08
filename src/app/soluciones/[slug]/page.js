@@ -8,6 +8,7 @@ import ProjectSection from '@/components/ProjectSection';
 import ClientScrollButton from '@/components/ClientScrollButton';
 import CallToAction from '@/components/CallToAction';
 import SolutionFaqs from '@/components/SolutionFaqs'; // <-- Componente Acordeón
+import DemoShowcase from '@/components/DemoShowcase';
 
 const solutionImages = {
     'marca-personal-profesionales': '/assets/images/web-para-profesionales.webp',
@@ -255,6 +256,9 @@ export default async function SolutionDetailPage({ params }) {
                     </div>
                 </div>
             </section>
+
+            {/* 4b. TIENDA DEMO (solo si la solución la define) */}
+            <DemoShowcase demo={solution.demo} />
 
             {/* 5. TÉRMINOS Y TRANSPARENCIA */}
             <section className="py-16 bg-[#0a0d14] border-b border-white/10">
