@@ -10,13 +10,13 @@ const userGoals = [
 		id: 'b2b',
 		buttonLabel: 'Captar Clientes B2B',
 		icon: 'fa-solid fa-briefcase',
-		badge: 'Solución Recomendada: Plan B2B Lead Gen',
-		title: 'Canal Digital Corporativo + Google Search Ads',
+		badge: 'Solución Recomendada: Plan Empresa',
+		title: 'Web Corporativa + Identidad + Google Search Ads',
 		description:
-			'Diseñado para empresas industriales, constructoras, servicios legales y consultoras. Creamos una plataforma corporativa rápida en React conectada a campañas de Google Ads que capturan a quienes buscan tu servicio activamente.',
-		includes: ['Plataforma Corporativa en React', 'Pauta publicitaria en Google Search', 'Telemetría de conversiones en GA4', 'Dashboard de leads en Looker Studio'],
-		primaryCtaText: 'Cotizar Ecosistema B2B',
-		detailLink: '/soluciones#planes-ecosistema',
+			'Para empresas con varios servicios, equipo o sedes. Creamos un sitio corporativo en React con una página por servicio para aparecer en Google, y lo conectamos a campañas que capturan a quienes buscan tu servicio activamente.',
+		includes: ['Web Corporativa con una página por servicio', 'Kit de identidad si no tienes guía de marca', 'Medición de conversiones en GA4', 'Google Search Ads con el plan Captación'],
+		primaryCtaText: 'Cotizar Plan Empresa',
+		detailLink: '/soluciones/empresas-b2b',
 	},
 	{
 		id: 'ecommerce',
@@ -32,15 +32,15 @@ const userGoals = [
 	},
 	{
 		id: 'autoridad',
-		buttonLabel: 'Marca Personal o Consultoría',
+		buttonLabel: 'Profesional o Pyme que parte',
 		icon: 'fa-solid fa-user-tie',
-		badge: 'Solución Recomendada: Plan Autoridad',
-		title: 'Oficina Digital One-Page en React (Strapi CMS)',
+		badge: 'Solución Recomendada: Plan Presencia',
+		title: 'Web One-Page + Identidad de Marca',
 		description:
-			'Especial para médicos, psicólogos, abogados y consultores independientes. Una tarjeta de presentación digital de alta gama para proyectar credibilidad, autoadministrable y orientada a canalizar consultas directas.',
-		includes: ['Sitio One-Page en React ultrarrápido', 'Panel autogestionable con Strapi CMS', 'Campañas de visibilidad en Meta Ads', 'Formulario directo y agendamiento'],
-		primaryCtaText: 'Cotizar Canal de Autoridad',
-		detailLink: '/soluciones/web-para-profesionales',
+			'Para profesionales independientes y negocios con una oferta principal o hasta 3 servicios. Una página rápida y autoadministrable, con tu marca ordenada desde el primer día y orientada a recibir consultas directas.',
+		includes: ['Sitio One-Page en React ultrarrápido', 'Kit de identidad si no tienes guía de marca', 'Panel autogestionable con Strapi CMS', 'Google o Meta Ads con el plan Captación'],
+		primaryCtaText: 'Cotizar Plan Presencia',
+		detailLink: '/soluciones/marca-personal-profesionales',
 	},
 	{
 		id: 'optimizacion',
@@ -57,7 +57,7 @@ const userGoals = [
 			'Optimización continua de CPL y ROAS',
 		],
 		primaryCtaText: 'Cotizar Módulos Específicos',
-		detailLink: '/soluciones#contratacion-modular',
+		detailLink: '/#planes-ecosistema',
 	},
 ];
 

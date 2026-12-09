@@ -7,8 +7,8 @@ import faqsData from '@/data/faqsData';
 
 const categories = [
 	{ label: 'Todas', tag: 'all' },
-	{ label: 'Profesionales', tag: 'marca-personal-profesionales' },
-	{ label: 'Empresas B2B', tag: 'empresas-b2b' },
+	{ label: 'Plan Presencia', tag: 'marca-personal-profesionales' },
+	{ label: 'Plan Empresa', tag: 'empresas-b2b' },
 	{ label: 'E-commerce', tag: 'ecommerce' },
 	{ label: 'Facturación & Pauta', tag: 'pauta' },
 ];

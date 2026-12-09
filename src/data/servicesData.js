@@ -53,8 +53,8 @@ export const servicesData = [
             }
         ],
         pricing: {
-            from: "$350.000 CLP",
-            maintenance: "$45.000 CLP / mes",
+            from: "$750.000 + IVA",
+            maintenance: "$90.000 + IVA / mes",
             features: [
                 "Arquitectura moderna en React para carga instantánea",
                 "Diseño UI/UX 100% personalizado a tu marca",
@@ -128,8 +128,8 @@ export const servicesData = [
             }
         ],
         pricing: {
-            from: "$1.200.000 CLP",
-            maintenance: "$45.000 CLP / mes",
+            from: "$1.200.000 + IVA",
+            maintenance: "Desde $90.000 + IVA / mes",
             features: [
                 "Arquitectura transaccional basada en Shopify",
                 "Integración de pasarelas de pago locales (Webpay, Mercado Pago)",
@@ -203,10 +203,10 @@ export const servicesData = [
             }
         ],
         pricing: {
-            from: "$180.000 CLP / mes",
+            from: "$180.000 + IVA / mes",
             maintenance: "Sujeto a inversión publicitaria",
             features: [
-                "Gestión técnica de Google Ads o Meta Ads (Pack Dual por $300.000 CLP/mes)",
+                "Gestión técnica de Google Ads o Meta Ads ($250.000 + IVA si la pauta supera $500.000; Google + Meta en plan Crecimiento)",
                 "Configuración de eventos de conversión y API de Meta",
                 "Estrategia de palabras clave negativas para evitar gasto inútil",
                 "Diseño y redacción de copys persuasivos",
@@ -278,8 +278,8 @@ export const servicesData = [
             }
         ],
         pricing: {
-            from: "$250.000 CLP",
-            maintenance: "$30.000 CLP / mes",
+            from: "$450.000 + IVA",
+            maintenance: "$60.000 + IVA / mes",
             features: [
                 "Estructura One-Page en React optimizada para móviles",
                 "Panel autogestionable moderno con Strapi CMS",

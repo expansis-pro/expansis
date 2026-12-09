@@ -1,16 +1,43 @@
 // src/data/solutionsData.js
+//
+// Catálogo 2027: los planes se eligen por tamaño del sitio (One-Page, Corporativa o tienda),
+// no por si el cliente es persona o empresa. La gestión mensual es la misma para todos:
+// Mantención, Captación o Crecimiento. Valores netos (+ IVA).
+// Los slugs se mantienen para no perder las URLs ya indexadas.
+
+// Gestión mensual común. La mantención cambia según el tamaño del sitio.
+// El detalle de cada plan (qué incluye, permanencia, pauta) vive en faqsData.
+const gestionMensual = (mantencion) => [
+    { name: "Mantención", price: `${mantencion} / mes`, short: "Tu web al día" },
+    { name: "Captación", price: "Desde $180.000 / mes", short: "+ anuncios en Google o Meta", highlight: true },
+    { name: "Crecimiento", price: "A cotizar", short: "+ 2 canales y SEO" }
+];
+
+// Franja resumida que se muestra bajo las pestañas de planes en el inicio.
+export const monthlyOverview = gestionMensual("Desde $60.000");
+
+// Línea única de condiciones (el detalle está en /faq).
+export const pricingTerms = "Valores + IVA · 50% al inicio y 50% al publicar · Si ya tienes guía de marca, descontamos el kit";
 
 export const solutionsData = [
     {
         slug: "marca-personal-profesionales",
-        badge: "Canal de Autoridad",
-        title: "Marca Personal & Profesionales",
-        tagline: "Convierte tu trayectoria y reputación en consultas de alto valor",
-        targetAudience: "Diseñado para médicos, psicólogos, abogados, peritos y consultores independientes que venden su conocimiento.",
-        heroText: "Orientado para profesionales y marcas personales. Vamos un paso más allá del boca en boca y construimos tu oficina digital: integramos desarrollo web optimizado, campañas en Meta y Google Ads, y seguimiento de leads para que puedas llenar tu agenda con clientes calificados.",
+        badge: "Plan Presencia",
+        title: "Presencia: Web One-Page + Identidad",
+        tabLabel: "Presencia",
+        forWho: "Para profesionales y negocios con hasta 3 servicios.",
+        highlights: [
+            "Web de una página, rápida y fácil de editar",
+            "Logo, colores y tipografías listos",
+            "WhatsApp, formulario y Google Analytics",
+            "Lista en 2 a 3 semanas"
+        ],
+        tagline: "Tu oferta clara en una sola página, con imagen profesional y lista para recibir consultas",
+        targetAudience: "Para profesionales independientes y negocios con una oferta principal o hasta 3 servicios: médicos, psicólogos, abogados, consultores y pymes que parten.",
+        heroText: "Una página rápida y bien presentada, con tu marca ordenada desde el primer día. Si no tienes logo en vector, colores ni tipografías definidas, el Kit de Identidad va incluido. Cuando quieras más consultas, sumas la gestión de Google o Meta Ads.",
         seo: {
-            title: "Canal Digital para Profesionales y Marcas Personales | Expansis Pro",
-            description: "Ecosistema digital en React con Strapi CMS, captación en Meta Ads y medición de conversiones para médicos, abogados y consultores en Chile."
+            title: "Página Web One-Page para Profesionales y Pymes | Expansis Pro",
+            description: "Web One-Page en React con kit de identidad, WhatsApp, SEO básico y medición en GA4 para profesionales y pymes en Chile. Desde $550.000 + IVA."
         },
         painPoints: [
             {
@@ -18,53 +45,49 @@ export const solutionsData = [
                 description: "Tener años de especialización no sirve si los pacientes o clientes no encuentran una plataforma que proyecte tu verdadero nivel profesional."
             },
             {
-                title: "Fuga de consultas por carga lenta",
-                description: "Los sitios hechos en WordPress con plantillas saturadas tardan más de 3 segundos en abrir, perdiendo hasta el 50% de las visitas interesadas."
+                title: "Una imagen que no se ve profesional",
+                description: "Logo en baja resolución, colores distintos en cada lugar y sin tipografías definidas: la web se atrasa o termina diseñándose sobre supuestos."
             },
             {
                 title: "Dependencia de recomendaciones informales",
-                description: "Sin una pauta publicitaria activa y controlada, tu flujo mensual de consultas se vuelve impredecible y dependiente de terceros."
+                description: "Sin un canal propio que reciba consultas, tu flujo mensual de clientes se vuelve impredecible y dependiente de terceros."
             }
         ],
         pricing: {
-            setup: "Desde $450.000 + IVA",
-            setupNote: "Pago único de implementación base",
-            maintenance: "$250.000 + IVA / mes",
-            commitment: "Compromiso mínimo de 2 meses",
-            adSpendSuggested: "$300.000 a $450.000 CLP / mes",
-            adSpendPlatform: "Google Ads + Meta",
-            adSpendNote: "Inversión pagada directamente por el cliente a Meta con tarjeta corporativa"
+            setup: "$550.000 + IVA",
+            setupShort: "Pago único · incluye tu marca",
+            monthly: gestionMensual("$60.000")
         },
         deliverables: [
-            "Web One-Page en React con hasta 5 secciones (Perfil, Especialidades, Trayectoria, Testimonios y Contacto)",
-            "Panel autogestionable Strapi CMS para editar textos, tarifas e imágenes sin tocar código",
-            "Formulario de contacto interactivo y canal directo integrado hacia WhatsApp y correo",
-            "Gestión técnica y estratégica de campañas de adquisición en Meta Ads",
-            "Diseño de piezas gráficas y creativos publicitarios mensuales incluido",
-            "Medición de visitas, clics y conversiones en Google Analytics 4 y GTM",
-            "Hosting de alta velocidad, certificados de seguridad SSL y mantención técnica continua",
-            "Reporte mensual de consultas recibidas, perfil de clientes y costo por prospecto"
+            "Kit de Identidad Esencial: logo vectorizado y sus versiones, paleta de colores, 2 tipografías y guía en PDF (se descuenta si ya tienes guía de marca)",
+            "Web One-Page en React con hasta 7 secciones (Inicio, Servicios, Sobre mí, Testimonios, Preguntas y Contacto)",
+            "Panel autogestionable Strapi CMS para editar textos e imágenes sin tocar código",
+            "Botón de WhatsApp y formulario de contacto conectado a tu correo",
+            "SEO básico y medición de visitas y consultas con Google Analytics 4 y GTM",
+            "Dominio y hosting el primer año, con certificado de seguridad SSL",
+            "Entrega en 2 a 3 semanas",
+            "Si creces a Web Corporativa dentro de 12 meses, abonamos el 50% de lo pagado"
         ],
         phases: [
             {
                 step: "01",
-                name: "Diagnóstico y Relato",
-                desc: "Entrevistamos al especialista para extraer su propuesta de valor única, credenciales y estructurar el recorrido de la consulta."
+                name: "Diagnóstico y Marca",
+                desc: "Revisamos si tienes guía de marca, ordenamos tu identidad y definimos la propuesta de valor y el recorrido de la consulta."
             },
             {
                 step: "02",
-                name: "Ingeniería Web & Strapi",
-                desc: "Desarrollamos la plataforma en React y configuramos el panel para que gestiones tus contenidos con total autonomía."
+                name: "Diseño y Desarrollo",
+                desc: "Construimos la página en React y configuramos el panel para que gestiones tus contenidos con autonomía."
             },
             {
                 step: "03",
-                name: "Activación de Pauta & Creativos",
-                desc: "Diseñamos las piezas visuales y lanzamos la campaña en Instagram y Facebook segmentada por zona geográfica e intereses."
+                name: "Publicación y Medición",
+                desc: "Conectamos dominio, WhatsApp, formulario y GA4 para saber cuántas consultas llegan y desde dónde."
             },
             {
                 step: "04",
-                name: "Medición y Reporte",
-                desc: "Auditamos las consultas entrantes y optimizamos los anuncios para reducir el costo por contacto agendado."
+                name: "Captación (opcional)",
+                desc: "Si eliges Captación, activamos campañas en Google o Meta y las optimizamos para bajar el costo por consulta."
             }
         ],
 
@@ -72,19 +95,27 @@ export const solutionsData = [
     },
     {
         slug: "empresas-b2b",
-        badge: "Canal Corporativo",
-        title: "Empresas & Servicios B2B",
-        tagline: "Posiciona tu solvencia técnica y genera un flujo continuo de cotizaciones",
-        targetAudience: "Para constructoras, empresas de servicios industriales, logística, firmas legales corporativas y consultoras de negocios.",
-        heroText: "Las empresas B2B necesitan una plataforma que valide su capacidad operativa ante directorios exigentes y capture demanda activa en Google Search combinada con retargeting institucional en Meta.",
+        badge: "Plan Empresa",
+        title: "Empresa: Web Corporativa + Identidad",
+        tabLabel: "Empresa",
+        forWho: "Para empresas con 4 o más servicios, equipo o sedes.",
+        highlights: [
+            "Una página por servicio para aparecer en Google",
+            "Logo, colores y tipografías listos",
+            "Formularios de cotización y medición",
+            "Lista en 4 a 6 semanas"
+        ],
+        tagline: "Una página por servicio para aparecer en Google y recibir cotizaciones calificadas",
+        targetAudience: "Para empresas y profesionales con 4 o más servicios, equipo, sedes o portafolio, o que quieren publicar contenido y posicionar cada servicio en Google.",
+        heroText: "Cuando tienes varios servicios, cada uno necesita su propia página para posicionarse en Google y convencer a quien compara. Construimos tu sitio corporativo con identidad ordenada, formularios de cotización y medición de conversiones, listo para sumar campañas cuando lo necesites.",
         seo: {
-            title: "Canal Corporativo para Empresas y Servicios B2B | Expansis Pro",
-            description: "Infraestructuras web B2B en React, gestión de Google Search Ads, retargeting en Meta, control de rentabilidad y dashboards Looker Studio en Chile."
+            title: "Página Web Corporativa para Empresas y Servicios B2B | Expansis Pro",
+            description: "Web corporativa en React con una página por servicio, SEO on-page, formularios de cotización y GA4 para empresas en Chile. Desde $850.000 + IVA."
         },
         painPoints: [
             {
                 title: "Pérdida de cotizaciones ante competidores más visibles",
-                description: "Cuando los gerentes buscan tus servicios industriales en Google, encuentran a tu competencia en los primeros lugares porque no captas demanda activa."
+                description: "Cuando los gerentes buscan tus servicios en Google, encuentran a tu competencia porque cada uno de sus servicios tiene su propia página posicionada."
             },
             {
                 title: "Falta de credibilidad ante comités de compra",
@@ -96,53 +127,57 @@ export const solutionsData = [
             }
         ],
         pricing: {
-            setup: "Desde $750.000 + IVA",
-            setupNote: "Pago único de implementación base",
-            maintenance: "$250.000 + IVA / mes",
-            commitment: "Compromiso mínimo de 2 meses",
-            adSpendSuggested: "$300.000 a $450.000 CLP / mes",
-            adSpendPlatform: "Google Ads + Meta",
-            adSpendNote: "Inversión pagada directamente por el cliente a Google y Meta"
+            setup: "Desde $850.000 + IVA",
+            setupShort: "Pago único · incluye tu marca",
+            monthly: gestionMensual("$90.000")
         },
         deliverables: [
-            "Web Multisección corporativa en React con hasta 5 páginas internas (Inicio, Servicios, Nosotros, Proyectos y Contacto)",
-            "Formularios avanzados de cotización y calificación estructurada de prospectos",
-            "Gestión integral de Google Search Ads (demanda activa) y retargeting en Meta Ads",
-            "Diseño de anuncios visuales y redacción técnica persuasiva (Copywriting corporativo)",
-            "Medición avanzada de conversiones y analítica web continua con GA4 y GTM",
-            "Dashboard interactivo en tiempo real con Looker Studio para consultar ventas y costos",
-            "Mantención técnica: hosting corporativo, copias de seguridad y soporte prioritario",
-            "Reporte mensual de rentabilidad, análisis de leads y perfil del comprador industrial"
+            "Kit de Identidad Esencial: logo vectorizado y sus versiones, paleta de colores, 2 tipografías y guía en PDF (se descuenta si ya tienes guía de marca)",
+            "Web Corporativa en React con hasta 8 páginas (Inicio, Nosotros, una página por servicio, Portafolio o Casos, Blog y Contacto)",
+            "SEO on-page en cada página para aparecer en Google por cada servicio",
+            "Formularios de cotización con calificación de prospectos",
+            "Medición de conversiones con GA4 y GTM, y alta en Google Search Console",
+            "Panel autogestionable para editar textos, servicios y casos",
+            "Hosting corporativo, respaldos y certificado SSL",
+            "Entrega en 4 a 6 semanas"
         ],
         phases: [
             {
                 step: "01",
-                name: "Levantamiento y Modelo de Negocio",
-                desc: "Auditamos tu ciclo de venta B2B, tus servicios de mayor margen y los criterios que evalúan tus clientes corporativos."
+                name: "Levantamiento y Marca",
+                desc: "Revisamos tu identidad, tus servicios de mayor margen y los criterios con que te evalúan tus clientes corporativos."
             },
             {
                 step: "02",
-                name: "Desarrollo en React & Formularios",
-                desc: "Construimos la plataforma con carga instantánea y diseñamos los formularios para filtrar prospectos calificados."
+                name: "Arquitectura y Contenidos",
+                desc: "Definimos una página por servicio con sus palabras clave y los textos que responden lo que el comprador busca."
             },
             {
                 step: "03",
-                name: "Estrategia Dual de Pauta (Google + Meta)",
-                desc: "Capturamos a las empresas que buscan tu servicio en Google Search y reforzamos la autoridad de tu marca en Instagram y Facebook."
+                name: "Desarrollo y Formularios",
+                desc: "Construimos la plataforma con carga instantánea y formularios que filtran prospectos calificados."
             },
             {
                 step: "04",
-                name: "Dashboard & Optimización de CAC",
-                desc: "Centralizamos la información en Looker Studio y refinamos palabras clave negativas para proteger tu rentabilidad."
+                name: "Medición y Captación",
+                desc: "Conectamos GA4, GTM y Search Console. Con Captación o Crecimiento, activamos Google Search y Meta para traer cotizaciones."
             }
         ],
 
-        relatedProjects: ["2v-express", "gonzalo-lobos", "estudio-brkovic"]
+        relatedProjects: ["lobos-miniexcavadoras", "2v-express", "estudio-brkovic"]
     },
     {
         slug: "ecommerce",
-        badge: "Canal Transaccional",
+        badge: "Plan E-commerce",
         title: "E-commerce & Tienda Online",
+        tabLabel: "E-commerce",
+        forWho: "Para marcas que venden productos en línea.",
+        highlights: [
+            "Tienda Shopify con Webpay y Mercado Pago",
+            "Despachos automáticos por región",
+            "Catálogo conectado a Google y Meta",
+            "Hasta 25 productos cargados"
+        ],
         tagline: "Automatiza tus ventas con pasarelas locales, couriers y catálogo sincronizado",
         targetAudience: "Para marcas comerciales, retail y distribuidores que comercializan productos físicos o digitales a escala.",
         heroText: "Vender en línea exige más que subir fotos a una tienda. Integramos Shopify con Webpay Plus, Mercado Pago, despacho automatizado y sincronización de inventario con Google y Meta Shopping para convertir visitas en transacciones rentables.",
@@ -165,15 +200,9 @@ export const solutionsData = [
             }
         ],
         pricing: {
-            promoTag: "50% OFF // Cupo Caso de Estudio",
-            originalSetup: "$1.450.000 + IVA",
-            setup: "$725.000 + IVA",
-            setupNote: "50% OFF promocional para primera marca seleccionada (Caso de Estudio)",
-            maintenance: "$250.000 + IVA / mes",
-            commitment: "Compromiso mínimo de 2 meses",
-            adSpendSuggested: "$300.000 a $450.000 CLP / mes",
-            adSpendPlatform: "Google Shopping + Meta Commerce Ads",
-            adSpendNote: "Inversión pagada directamente por el cliente a Google y Meta"
+            setup: "Desde $1.200.000 + IVA",
+            setupShort: "Pago único según alcance",
+            monthly: gestionMensual("Desde $90.000")
         },
         deliverables: [
             "Tienda online completa con arquitectura de alta conversión móvil y de escritorio en Shopify",
@@ -182,8 +211,8 @@ export const solutionsData = [
             "Configuración de reglas de couriers y tarificación automática según zonas de despacho",
             "Sincronización de catálogo con Meta Commerce Manager y Google Merchant Center",
             "Flujo automatizado de recuperación de carritos abandonados por correo electrónico",
-            "Dashboard en vivo cruzando ventas reales frente a gasto publicitario (ROAS)",
-            "Soporte técnico continuo, capacitación de administración y optimización de tienda"
+            "Medición de ventas y conversiones con GA4 y GTM",
+            "Capacitación para administrar productos, promociones y despachos"
         ],
         phases: [
             {
@@ -204,7 +233,7 @@ export const solutionsData = [
             {
                 step: "04",
                 name: "Auditoría de ROAS & Escalamiento",
-                desc: "Medimos el retorno sobre la inversión en pauta y optimizamos los productos con mayor margen de ganancia."
+                desc: "Con Captación o Crecimiento, medimos el retorno de la pauta y escalamos los productos con mayor margen."
             }
         ],
 

@@ -2,7 +2,7 @@
 import React from 'react';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
-import { getSolutionBySlug, getAllSolutionSlugs } from '@/data/solutionsData';
+import { getSolutionBySlug, getAllSolutionSlugs, pricingTerms } from '@/data/solutionsData';
 import { getFaqsBySolutionSlug } from '@/data/faqsData'; // <-- Helper por Tag
 import ProjectSection from '@/components/ProjectSection';
 import ClientScrollButton from '@/components/ClientScrollButton';
@@ -124,48 +124,25 @@ export default async function SolutionDetailPage({ params }) {
 
                         {/* Derecha: Inversión */}
                         <div className="lg:col-span-5">
-                            <div className="border border-white/15 bg-black/80 backdrop-blur-md p-6 sm:p-8 font-mono mb-6">
-                                <div className="flex items-center justify-between border-b border-white/10 pb-4 mb-6">
-                                    <span className="text-xs uppercase tracking-widest text-primario">Inversión Estimada</span>
-                                </div>
+                            <div className="border border-white/15 bg-black/80 backdrop-blur-md p-6 sm:p-8 mb-6">
+                                <span className="font-mono text-[10px] uppercase tracking-widest text-primario block mb-4">Inversión</span>
+                                <span className="block text-3xl text-white font-medium">{solution.pricing.setup}</span>
+                                <span className="block text-xs text-zinc-400 font-mono mt-2">{solution.pricing.setupShort}</span>
 
-                                <div className="mb-6 border-b border-white/10 pb-6">
-                                    <div className="flex items-center gap-2 mb-2">
-                                        <span className="text-[10px] uppercase text-zinc-500 block">Setup Inicial (Pago Único)</span>
-                                        {solution.pricing?.promoTag && (
-                                            <span className="font-mono text-[9px] uppercase tracking-wider text-emerald-400 bg-emerald-500/10 px-2 py-0.5 border border-emerald-500/30">
-                                                {solution.pricing.promoTag}
-                                            </span>
-                                        )}
-                                    </div>
-                                    <div className="flex items-baseline gap-3 mt-1">
-                                        <span className="text-2xl text-white font-medium block">{solution.pricing.setup}</span>
-                                        {solution.pricing?.originalSetup && (
-                                            <span className="text-xs text-zinc-500 line-through font-mono">{solution.pricing.originalSetup}</span>
-                                        )}
-                                    </div>
-                                    <span className="text-[10px] text-zinc-500">{solution.pricing.setupNote}</span>
-                                </div>
-
-                                {/* Mantención mensual */}
-                                <div className="p-4 flex flex-col lg:flex-row items-start lg:items-center justify-between text-xs border-b border-white/5 gap-2 lg:gap-0">
-                                    <span className="text-zinc-400">Mantención mensual:</span>
-                                    <span className="text-white font-medium">{solution.pricing.maintenance}</span>
-                                </div>
-
-                                {/* Pauta sugerida - Con separación garantizada y sin choques */}
-                                <div className="p-4 flex flex-col lg:flex-row items-start lg:items-center justify-between text-xs border-b border-white/5 gap-2 lg:gap-0">
-                                    <span className="text-zinc-400 pl-1">
-                                        Pauta sugerida ({solution.pricing.adSpendPlatform}):
-                                    </span>
-                                    <span className="text-primario font-medium self-end lg:self-auto pl-1 lg:pl-0">
-                                        {solution.pricing.adSpendSuggested}
-                                    </span>
-                                </div>
-
-                                <div className="p-3 bg-white/[0.02] text-[10px] text-zinc-500 flex justify-between mt-2">
-                                    <span>Condición de inicio:</span>
-                                    <span className="text-zinc-400">{solution.pricing.commitment}</span>
+                                <div className="mt-8 pt-6 border-t border-white/10">
+                                    <span className="font-mono text-[10px] uppercase tracking-wider text-zinc-500 block mb-3">Gestión mensual</span>
+                                    <ul className="space-y-3">
+                                        {solution.pricing.monthly?.map((opt) => (
+                                            <li key={opt.name} className="flex items-baseline justify-between gap-4 text-sm">
+                                                <span className={opt.highlight ? "text-white" : "text-zinc-300"}>
+                                                    {opt.name}
+                                                    {opt.highlight && <span className="ml-2 font-mono text-[9px] uppercase tracking-wider text-primario">★</span>}
+                                                    <span className="block text-xs text-zinc-500 font-light">{opt.short}</span>
+                                                </span>
+                                                <span className="text-white font-mono text-right sm:whitespace-nowrap">{opt.price}</span>
+                                            </li>
+                                        ))}
+                                    </ul>
                                 </div>
                             </div>
 
@@ -173,7 +150,7 @@ export default async function SolutionDetailPage({ params }) {
                                 action="openDrawer"
                                 className="w-full py-4 bg-primario text-white text-xs font-mono uppercase tracking-[0.2em] font-semibold hover:bg-primario/90 transition-all cursor-pointer flex items-center justify-center gap-2"
                             >
-                                Iniciar Evaluación →
+                                Cotizar {solution.tabLabel} →
                             </ClientScrollButton>
                         </div>
                     </div>
@@ -260,21 +237,12 @@ export default async function SolutionDetailPage({ params }) {
             {/* 4b. TIENDA DEMO (solo si la solución la define) */}
             <DemoShowcase demo={solution.demo} />
 
-            {/* 5. TÉRMINOS Y TRANSPARENCIA */}
-            <section className="py-16 bg-[#0a0d14] border-b border-white/10">
+            {/* 5. CONDICIONES (el detalle está en las preguntas frecuentes de abajo) */}
+            <section className="py-8 bg-[#0a0d14] border-b border-white/10">
                 <div className="container-pro max-w-5xl mx-auto px-4">
-                    <div className="p-6 sm:p-8 border border-white/10 bg-[#0f1420] text-xs text-zinc-400 font-light space-y-4">
-                        <h3 className="font-mono text-white text-sm mb-4 tracking-wider uppercase">[ TÉRMINOS Y TRANSPARENCIA COMERCIAL ]</h3>
-                        <p>
-                            <strong className="text-white font-mono font-medium">[01. ALCANCE Y VALORES NETOS]</strong> Todos los valores de Setup y Mantención indicados en esta propuesta son montos netos (+ IVA). Corresponden a una base técnica de referencia y se confirman formalmente tras la sesión de diagnóstico inicial con nuestro equipo.
-                        </p>
-                        <p>
-                            <strong className="text-white font-mono font-medium">[02. FACTURACIÓN]</strong> La mantención mensual cubre honorarios de soporte, servidor, diseño publicitario y optimización técnica. El saldo sugerido de pauta se cancela directamente por el cliente a las plataformas publicitarias (Google / Meta) utilizando su propia tarjeta corporativa, sin comisiones ocultas de intermediación por parte de la agencia.
-                        </p>
-                        <p>
-                            <strong className="text-white font-mono font-medium">[03. APRENDIZAJE ALGORÍTMICO]</strong> El compromiso de 60 días no es una atadura comercial, sino un requerimiento técnico que permite a los algoritmos de Inteligencia Artificial de las plataformas recopilar datos estadísticamente significativos para estabilizar y optimizar el costo de adquisición de sus prospectos.
-                        </p>
-                    </div>
+                    <p className="text-xs text-zinc-500 font-light">
+                        {pricingTerms} · Pauta aparte, la pagas directo a Google o Meta · Más detalles en las preguntas frecuentes de abajo.
+                    </p>
                 </div>
             </section>
 

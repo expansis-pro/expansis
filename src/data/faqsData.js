@@ -18,48 +18,72 @@ const FAQS = [
         {
                 id: "faq_sol_marca_personal",
                 tags: ["marca-personal-profesionales", "servicios"],
-                pregunta: "¿Qué incluye la solución de \"Marca Personal & Profesionales\"?",
-                respuesta_web: `Este programa está diseñado para especialistas que venden su conocimiento (médicos, psicólogos, abogados y consultores). Incluye:
-• Oficina digital One-Page en React: Carga instantánea, diseño de alta autoridad y adaptabilidad móvil total.
-• Panel Strapi CMS: Administrador moderno e independiente para editar textos, servicios, tarifas y fotos sin tocar código.
-• Puntos de conversión: Integración directa a WhatsApp profesional y formulario estructurado.
-• Adquisición en Meta Ads: Estrategia y gestión técnica de campañas en Instagram y Facebook para llenar tu agenda.
-• Creativos mensuales: Diseño gráfico y redacción persuasiva de los anuncios incluido.
-• Telemetría y analítica: Medición de eventos clave con Google Analytics 4 y GTM.
-• Infraestructura continua: Servidor de alta velocidad, certificados SSL, monitoreo y soporte técnico ante fallas críticas.`,
-                respuesta_bot: `El programa *Marca Personal & Profesionales* incluye tu oficina digital completa:
+                pregunta: "¿Qué incluye el Plan Presencia?",
+                respuesta_web: `Está pensado para profesionales independientes y negocios con una oferta principal o hasta 3 servicios. Incluye:
+• Kit de Identidad Esencial: logo vectorizado y sus versiones, paleta de colores, 2 tipografías y guía en PDF. Si ya tienes guía de marca, se descuenta.
+• Web One-Page en React: hasta 7 secciones (Inicio, Servicios, Sobre mí, Testimonios, Preguntas y Contacto), carga rápida y diseño adaptado a celulares.
+• Panel Strapi CMS: editas textos e imágenes sin tocar código.
+• Puntos de contacto: botón de WhatsApp y formulario conectado a tu correo.
+• SEO básico y medición con Google Analytics 4 y GTM.
+• Dominio y hosting el primer año, con certificado SSL.
 
-• *Web One-Page en React:* Carga ultra rápida y diseño enfocado en autoridad.
-• *Panel Strapi CMS:* Administras tus textos, fotos y tarifas sin tocar código.
-• *Ruteo directo a WhatsApp* y formulario de contacto estructurado.
-• *Pauta en Meta Ads:* Campañas en Instagram y Facebook para llenar tu agenda.
-• *Diseño de creativos mensuales:* Piezas gráficas y textos publicitarios incluidos.
-• *Hosting de alta velocidad, SSL* y analítica con GA4. 🚀`
+La gestión mensual se elige aparte: Mantención (la web al día), Captación (suma Google o Meta Ads) o Crecimiento (dos canales de anuncios y SEO).`,
+                respuesta_bot: `El *Plan Presencia* es para profesionales y negocios con una oferta principal o hasta 3 servicios:
+
+• *Kit de Identidad:* logo vectorizado, colores y tipografías (se descuenta si ya tienes guía de marca).
+• *Web One-Page en React:* hasta 7 secciones, rápida y adaptada a celulares.
+• *Panel Strapi CMS* para editar textos e imágenes.
+• *WhatsApp, formulario, SEO básico y GA4.*
+• *Dominio y hosting el primer año.*
+
+La gestión mensual la eliges aparte: Mantención, Captación (con anuncios) o Crecimiento. 🚀`
         },
 
         {
                 id: "faq_sol_empresas_b2b",
                 tags: ["empresas-b2b", "servicios"],
-                pregunta: "¿Qué incluye la solución de \"Empresas y servicios B2B\"?",
-                respuesta_web: `Diseñada para constructoras, servicios industriales, logística, firmas legales y consultoras corporativas. Incluye:
-• Web corporativa multi-sección en React: Hasta 5 páginas internas estructuradas (Inicio, Servicios, Nosotros, Proyectos y Contacto).
-• Formularios de cotización calificada: Validación con campos corporativos (RUT empresa, cargo y requerimiento) para filtrar spam.
-• Pauta combinada (Google + Meta): Captación de demanda activa en Google Search Ads más retargeting institucional en Meta Ads.
-• Producción de anuncios: Copywriting técnico persuasivo y diseño de piezas gráficas corporativas.
-• Dashboard Looker Studio en vivo: Panel interactivo en tiempo real para auditar visitas, cotizaciones generadas y Costo por Prospecto (CAC).
-• Soporte y servidor: Hosting corporativo de alto rendimiento, respaldos periódicos y soporte técnico prioritario.`,
-                respuesta_bot: `El programa *Empresas & Servicios B2B* consolida tu captación corporativa:
+                pregunta: "¿Qué incluye el Plan Empresa?",
+                respuesta_web: `Está pensado para empresas y profesionales con 4 o más servicios, equipo, sedes o portafolio, o que quieren posicionar cada servicio en Google. Incluye:
+• Kit de Identidad Esencial: logo vectorizado y sus versiones, paleta, tipografías y guía en PDF. Si ya tienes guía de marca, se descuenta.
+• Web Corporativa en React: hasta 8 páginas (Inicio, Nosotros, una página por servicio, Portafolio o Casos, Blog y Contacto).
+• SEO on-page en cada página, para aparecer en Google por cada servicio.
+• Formularios de cotización calificada: campos corporativos para filtrar spam y prospectos poco serios.
+• Medición de conversiones con GA4 y GTM, y alta en Google Search Console.
+• Panel autogestionable para editar textos, servicios y casos.
 
-• *Web Multi-sección en React:* Hasta 5 páginas corporativas de carga instantánea.
-• *Formularios B2B avanzados:* Con validación de RUT empresa y cargo para filtrar prospectos reales.
-• *Estrategia Dual de Pauta:* Capturamos la búsqueda activa en *Google Search Ads* y reforzamos con retargeting en *Meta Ads*.
-• *Dashboard Looker Studio:* Mides cotizaciones, costos y retorno en vivo.
-• *Diseño de anuncios, hosting corporativo y soporte prioritario.* 🏢`
+La gestión mensual se elige aparte: Mantención, Captación (Google Search Ads) o Crecimiento (Google + Meta y SEO mensual).`,
+                respuesta_bot: `El *Plan Empresa* es para empresas con varios servicios, equipo o sedes:
+
+• *Kit de Identidad* (se descuenta si ya tienes guía de marca).
+• *Web Corporativa en React:* hasta 8 páginas, con una página por servicio.
+• *SEO on-page* para aparecer en Google por cada servicio.
+• *Formularios de cotización* que filtran prospectos reales.
+• *GA4, GTM y Search Console.*
+
+La gestión mensual la eliges aparte: Mantención, Captación o Crecimiento. 🏢`
+        },
+
+        {
+                id: "faq_sol_one_page_o_corporativa",
+                tags: ["marca-personal-profesionales", "empresas-b2b", "servicios"],
+                pregunta: "¿Cómo sé si necesito una web One-Page o una Corporativa?",
+                respuesta_web: `No depende de si eres persona o empresa, sino de cuántas cosas necesitas mostrar y posicionar. Te recomendamos Web Corporativa (Plan Empresa) si se cumple al menos una de estas condiciones:
+1. Tienes 4 o más servicios o líneas de negocio.
+2. Necesitas aparecer en Google por cada servicio por separado.
+3. Vas a publicar contenido: blog, noticias o casos.
+4. Tienes equipo, sedes o portafolio que mostrar con detalle.
+
+Si no se cumple ninguna, una One-Page (Plan Presencia) es suficiente. Y si después creces, dentro de los 12 meses siguientes abonamos el 50% de lo pagado por la One-Page al pasar a Corporativa.`,
+                respuesta_bot: `Depende de cuántas cosas necesitas mostrar, no de si eres persona o empresa. 🤔
+
+Te conviene *Corporativa* si tienes 4 o más servicios, quieres aparecer en Google por cada uno, vas a publicar contenido o tienes equipo, sedes o portafolio.
+
+Si no, una *One-Page* es suficiente. Y si creces dentro de 12 meses, abonamos el 50% de la One-Page al pasar a Corporativa. ✅`
         },
 
         {
                 id: "faq_sol_ecommerce",
-                tags: ["ecommerce", "servicios", "promociones"],
+                tags: ["ecommerce", "servicios"],
                 pregunta: "¿Qué incluye la solución de \"Ecommerce\"?",
                 respuesta_web: `Construimos un ecosistema de venta automatizado sobre Shopify. Incluye:
 • Tienda online de alta conversión: Arquitectura transaccional optimizada para navegación móvil y de escritorio.
@@ -68,17 +92,18 @@ const FAQS = [
 • Logística automatizada: Reglas de despacho por regiones/comunas o conexión directa con couriers chilenos.
 • Catálogos de pauta sincronizados: Enlace automático de inventario con Google Shopping y Meta Commerce Manager.
 • Automatizaciones de rescate: Flujos automáticos de recuperación de carritos abandonados por correo electrónico.
-• Dashboard de ROAS en vivo: Control en tiempo real de ventas brutas versus gasto publicitario.
-• Caso de Estudio: Disponemos de beneficios especiales en el Setup Inicial para marcas seleccionadas dentro de nuestro programa de Caso de Estudio.`,
+• Medición de ventas y conversiones con GA4 y GTM, y capacitación para administrar tu tienda.
+
+Si no tienes guía de marca, sumamos el Kit de Identidad. La gestión de campañas en Google Shopping y Meta se contrata aparte con los planes Captación o Crecimiento.`,
                 respuesta_bot: `El programa *E-commerce & Tienda Online* automatiza tu venta digital:
 
 • *Tienda en Shopify:* Arquitectura de alta conversión y carga inicial de hasta 25 productos.
 • *Pagos en Chile:* Integración lista con Webpay Plus y Mercado Pago (débito y cuotas).
 • *Envíos automatizados:* Integración con couriers locales según regiones.
 • *Catálogo publicitario sincronizado* con Google Shopping y Meta Commerce.
-• *Correos de carritos abandonados* automáticos y dashboard de ventas (ROAS).
+• *Correos de carritos abandonados* automáticos y medición en GA4.
 
-🎁 *Beneficio activo:* Consulta por las condiciones especiales reservadas para nuestro cupo de *Caso de Estudio*. 🛒`
+Las campañas se suman con los planes *Captación o Crecimiento*. 🛒`
         },
 
         {
@@ -135,25 +160,22 @@ Esto garantiza que la titularidad legal de tu tienda sea tuya al 100%. Nuestros 
                 id: "faq_fin_solo_web_sin_pauta",
                 tags: ["marca-personal-profesionales", "empresas-b2b", "servicios"],
                 pregunta: "¿Si solo necesito hacer una página web y no necesito pauta cómo se gestiona?",
-                respuesta_web: `Si tu empresa solo necesita el activo web (diseño y programación en React) sin gestión de campañas publicitarias, se estructura como un proyecto de Desarrollo Web tradicional con pago único de implementación base.
+                respuesta_web: `Es la forma más simple de partir. Pagas el Setup del plan (la web y, si hace falta, el Kit de Identidad) y eliges la gestión mensual de Mantención, que no incluye anuncios.
 
-En esta modalidad no abonas la mantención publicitaria mensual. Al finalizar el desarrollo, te entregamos el sitio probado y el código fuente. Para mantener la web online, puedes alojarla en tu propia infraestructura o coordinar un plan básico de soporte técnico y servidor dedicado según tus requerimientos.`,
-                respuesta_bot: `¡Totalmente viable! Si no requieres pauta publicitaria, cotizamos únicamente el *Desarrollo Web en React como pago único*.
+La Mantención cubre hosting, respaldos, actualizaciones, seguridad, hasta 2 cambios de contenido al mes y soporte por WhatsApp. Cuando quieras empezar a captar clientes con anuncios, pasas a Captación o Crecimiento sin rehacer nada.`,
+                respuesta_bot: `¡Totalmente viable! Pagas el *Setup de la web* y eliges la gestión mensual de *Mantención*, que no incluye anuncios.
 
-En ese caso, no aplica la mantención publicitaria mensual. Te entregamos la web lista y solo coordinamos el servidor básico o te pasamos los archivos para tu propio hosting. 💻`
+Cubre hosting, respaldos, seguridad, cambios menores y soporte. Cuando quieras anuncios, pasas a *Captación o Crecimiento*. 💻`
         },
 
-        // ─────────────────────────────────────────────────────────
-        // 02. CONDICIONES FINANCIERAS Y OPERATIVAS
-        // ─────────────────────────────────────────────────────────
         {
                 id: "faq_fin_inversion_publicidad",
                 tags: ["marca-personal-profesionales", "empresas-b2b", "ecommerce", "facturacion", "pauta"],
                 pregunta: "¿La inversión de publicidad va incluida en la mensualidad?",
-                respuesta_web: `No. Los honorarios mensuales de mantención cubren exclusivamente los servicios profesionales de Expansis Pro: administración de servidores, soporte técnico web, diseñador para las piezas publicitarias mensuales y la optimización continua del Growth Specialist.
+                respuesta_web: `No. La gestión mensual (Captación o Crecimiento) cubre exclusivamente los servicios profesionales de Expansis Pro: mantención de la web, gestión y optimización de campañas, creativos e informes.
 
 El saldo para circular tus anuncios en redes o buscadores se abona directamente por el cliente a las plataformas (Google Ads o Meta Ads) mediante tarjeta corporativa propia. Esto garantiza que no existan comisiones ocultas de intermediación y que la factura publicitaria salga a nombre de tu empresa.`,
-                respuesta_bot: `No. La mensualidad cubre nuestros honorarios profesionales: soporte técnico, servidor, diseñador para tus creativos y optimización de campañas.
+                respuesta_bot: `No. La gestión mensual cubre nuestros honorarios: mantención de la web, gestión de campañas, creativos e informes.
 
 El saldo para pauta lo pagas tú directamente a *Google o Meta* con tu tarjeta según el presupuesto que definamos. Así no pagas sobrecargos ni comisiones de intermediación. 💡`
         },
@@ -190,44 +212,44 @@ Los algoritmos de IA de Google y Meta necesitan las primeras semanas para salir 
         {
                 id: "faq_fin_que_es_mantencion",
                 tags: ["marca-personal-profesionales", "empresas-b2b", "ecommerce", "mantencion", "servicios"],
-                pregunta: "¿En la página veo que hablas de Mantención mensual, qué significa?",
-                respuesta_web: `La mantención mensual es el servicio integral que asegura que tu ecosistema digital opere de manera activa, rápida y rentable mes a mes. Incluye cuatro pilares:
-1. Soporte e Infraestructura: Servidor cloud de alta velocidad, renovación de certificados SSL, copias de seguridad continuas y resolución de incidencias técnicas.
-2. Producción Creativa: Diseño gráfico mensual de piezas publicitarias para Meta y redacción de copys persuasivos.
-3. Growth & Performance: Gestión técnica y estratégica de campañas en Google y Meta, refinamiento de palabras clave negativas, optimización de pujas y retargeting.
-4. Inteligencia de Datos: Actualización de dashboards en vivo (Looker Studio / GA4) y reporte mensual de prospectos y rentabilidad.`,
-                respuesta_bot: `La *Mantención Mensual* mantiene tu canal digital funcionando como un activo comercial vivo. Cubre 4 áreas:
+                pregunta: "¿Qué diferencia hay entre Mantención, Captación y Crecimiento?",
+                respuesta_web: `Son los tres planes de gestión mensual. Son iguales para cualquier cliente y cada uno incluye el anterior:
+1. Mantención: hosting, respaldos, actualizaciones, seguridad, hasta 2 cambios de contenido al mes y soporte por WhatsApp. El valor depende del tamaño del sitio (One-Page o Corporativa).
+2. Captación: todo lo de Mantención más la gestión de Google Ads (o Meta Ads), optimización semanal de palabras clave y negativas, e informe mensual de consultas y costos.
+3. Crecimiento: todo lo de Captación más un segundo canal de anuncios (Google y Meta) y SEO mensual con contenidos optimizados y seguimiento en Search Console.
 
-1️⃣ *Infraestructura:* Hosting de alta velocidad, seguridad SSL, respaldos y soporte técnico.
-2️⃣ *Diseño de Anuncios:* Nuevas piezas gráficas mensuales y textos persuasivos.
-3️⃣ *Optimización Publicitaria:* Monitoreo semanal de campañas en Google/Meta para reducir costos de captación.
-4️⃣ *Reportes:* Telemetría de visitas, prospectos y ventas en tiempo real. ⚙️`
+La pauta publicitaria no está incluida en ningún plan: se paga directo a Google o Meta.`,
+                respuesta_bot: `Son los 3 planes de gestión mensual, y cada uno incluye el anterior:
+
+1️⃣ *Mantención:* hosting, respaldos, seguridad, cambios menores y soporte.
+2️⃣ *Captación:* + gestión de Google Ads (o Meta), optimización semanal e informe mensual.
+3️⃣ *Crecimiento:* + segundo canal de anuncios y SEO mensual.
+
+La pauta se paga aparte, directo a Google o Meta. ⚙️`
         },
 
         {
                 id: "faq_fin_puedo_no_pagar_mantencion",
                 tags: ["marca-personal-profesionales", "empresas-b2b", "ecommerce", "mantencion", "condiciones"],
-                pregunta: "¿Puedo no pagar la mantención mensual?",
-                respuesta_web: `Dentro del programa de Canal Digital, los dos primeros meses de mantención son obligatorios para garantizar la estabilización técnica y publicitaria.
+                pregunta: "¿Puedo no pagar la gestión mensual?",
+                respuesta_web: `Captación y Crecimiento tienen un mínimo de 2 meses para estabilizar las campañas. Cumplido ese plazo, puedes bajar a Mantención o pausar la gestión de anuncios cuando quieras.
 
-Una vez cumplidos los 60 días iniciales, tienes total libertad:
-• Si decides pausar o prescindir de la mantención, el servicio de gestión publicitaria, reportería y diseño de creativos se detiene.
-• Como eres dueño absoluto de tu web, código y cuentas de anuncios, puedes administrar la plataforma por tu cuenta o transferir el alojamiento a tu propio servidor sin costos de salida ni penalizaciones.`,
-                respuesta_bot: `Durante los primeros *2 meses de implementación base* la mantención es obligatoria para estabilizar el canal técnico y la pauta.
+La Mantención es la que mantiene tu web online, segura y al día. Como eres dueño absoluto de tu web, código y cuentas de anuncios, también puedes llevar el sitio a tu propio servidor y administrarlo por tu cuenta, sin costos de salida ni penalizaciones.`,
+                respuesta_bot: `*Captación y Crecimiento* tienen un mínimo de 2 meses. Después puedes bajar a *Mantención* o pausar los anuncios cuando quieras.
 
-Cumplido ese plazo inicial, *tienes libertad total de continuar o pausarla*. Al ser dueño del 100% de tu código y accesos, puedes gestionar el activo por tu cuenta si lo prefieres, sin contratos de amarre. ✅`
+Al ser dueño del 100% de tu código y accesos, también puedes llevar la web a tu propio servidor, sin contratos de amarre. ✅`
         },
 
         {
                 id: "faq_fin_sin_pauta_corre_mantencion",
                 tags: ["marca-personal-profesionales", "empresas-b2b", "ecommerce", "mantencion", "pauta"],
                 pregunta: "¿Qué pasa si no tengo pauta publicitaria, corre la mantención mensual?",
-                respuesta_web: `Nuestra mantención está estructurada como un pack integral donde la gestión de pauta y el soporte web van de la mano.
+                respuesta_web: `Si no vas a hacer campañas, no pagas gestión de anuncios. Eliges el plan de Mantención, que cubre solo lo que tu web necesita para seguir rápida y segura: hosting, certificados SSL, respaldos, actualizaciones, cambios menores y soporte.
 
-Si decides no realizar campañas publicitarias de forma definitiva, no tiene sentido pagar este programa completo. En ese escenario, migramos tu contrato hacia un plan de Soporte Web Técnico Puro (a una fracción del costo), enfocado exclusivamente en servidor, certificados SSL, monitoreo de seguridad y respaldos.`,
-                respuesta_bot: `Si decides no hacer pauta publicitaria de forma permanente, no necesitas pagar la mantención completa.
+Cuando decidas invertir en anuncios, pasas a Captación o Crecimiento.`,
+                respuesta_bot: `Si no haces pauta, no pagas gestión de anuncios: quedas en el plan de *Mantención*, que mantiene tu web rápida y segura en la nube.
 
-En ese caso, reajustamos el servicio a un *plan básico de servidor y soporte técnico* para que tu página web siga rápida y segura en la nube sin pagar por gestión de anuncios. 🛡️`
+Cuando quieras anuncios, pasas a *Captación o Crecimiento*. 🛡️`
         },
 
         {
@@ -236,10 +258,10 @@ En ese caso, reajustamos el servicio a un *plan básico de servidor y soporte t�
                 pregunta: "¿Qué pasa si un mes no tengo presupuesto para financiar la pauta?",
                 respuesta_web: `La inversión en pauta es 100% flexible y la controlas tú. Si tu empresa enfrenta un mes de menor liquidez, puedes pausar o reducir a cero la inversión en Google o Meta directamente desde tu cuenta publicitaria, sin que las plataformas te cobren multas.
 
-Durante ese mes, nuestros honorarios de mantención se mantienen para sostener el servidor, realizar optimizaciones de estructura web y preparar los creativos y audiencias para que vuelvas a encender la captación con fuerza cuando lo estimes conveniente.`,
+Durante ese mes, nuestra gestión se mantiene para sostener la web, revisar la estructura de las campañas y dejar listos los anuncios y audiencias para que vuelvas a encender la captación cuando lo estimes conveniente. Si la pausa va a ser larga, puedes bajar a Mantención una vez cumplido el mínimo de 2 meses.`,
                 respuesta_bot: `No pasa nada grave. El presupuesto de pauta es *100% flexible*: puedes pausar tus campañas en Google o Meta desde tu panel en cualquier momento sin penalizaciones.
 
-Nuestra mantención sigue activa asegurando tu servidor, tu web y dejando listos los nuevos anuncios para cuando decidas reactivar la inversión. 👍`
+Nuestra gestión sigue activa cuidando tu web y dejando listos los anuncios para cuando decidas reactivar la inversión. Si la pausa es larga, puedes bajar a *Mantención*. 👍`
         },
 
         {
@@ -247,8 +269,8 @@ Nuestra mantención sigue activa asegurando tu servidor, tu web y dejando listos
                 tags: ["marca-personal-profesionales", "empresas-b2b", "ecommerce", "autoadministrable"],
                 pregunta: "¿Puedo editar mis textos y fotos después de entregada la página?",
                 respuesta_web: `Sí, con total autonomía. Diseñamos nuestras plataformas con paneles de administración desacoplados del código fuente:
-• Marca Personal: Conectamos React con Strapi CMS, permitiendo actualizar biografía, especialidades, tarifas y fotos en un entorno limpio.
-• Empresas B2B: Dispones de panel autogestionable estructurado para modificar contenidos corporativos, casos de estudio y testimonios.
+• Plan Presencia: Conectamos React con Strapi CMS, permitiendo actualizar biografía, especialidades, tarifas y fotos en un entorno limpio.
+• Plan Empresa: Dispones de panel autogestionable estructurado para modificar contenidos corporativos, casos de estudio y testimonios.
 • E-commerce: Administras todo el inventario, descripciones de producto, promociones y despachos directamente desde Shopify.
 
 Todo esto sin riesgo de desconfigurar el diseño o alterar la velocidad de carga (WPO).`,
@@ -261,12 +283,16 @@ Podrás modificar textos, fotos, tarifas o productos en segundos, con total auto
                 id: "faq_tec_negociar_con_logo_guardado",
                 tags: ["marca-personal-profesionales", "empresas-b2b", "ecommerce", "branding", "tarifas"],
                 pregunta: "¿Tengo un logo guardado, sirve para poder negociar precio?",
-                respuesta_web: `Tener un logotipo en alta resolución y un manual de marca previo es excelente porque acelera los tiempos de la fase inicial de diagnóstico y relato. Sin embargo, no modifica el valor del Setup inicial.
+                respuesta_web: `Sí, si cumple con lo necesario para construir la web. Todos nuestros planes incluyen el Kit de Identidad Esencial, que se descuenta del Setup si ya tienes:
+1. Logo en vector (SVG, AI, EPS o PDF editable), no solo un PNG o una foto.
+2. Versión del logo para fondo claro y para fondo oscuro.
+3. Paleta de colores con códigos (HEX o RGB).
+4. Tipografías definidas.
 
-Los costos de implementación de Expansis Pro no financian el diseño de un logotipo; financian la ingeniería de software: programación en React o Shopify, arquitectura de carga rápida, conexión de eventos de conversión en GA4/GTM, configuración de pasarelas locales y despliegue de infraestructura en la nube.`,
-                respuesta_bot: `Tener tu logo y manual de estilo listo nos ayuda a avanzar más rápido en el diseño, pero *no reduce el valor del Setup base*.
+Si te falta alguno, el Kit los resuelve antes de diseñar la web, para que el sitio no se atrase ni se diseñe sobre supuestos.`,
+                respuesta_bot: `¡Sí! Si ya tienes *logo en vector, versiones para fondo claro y oscuro, paleta de colores con códigos y tipografías definidas*, descontamos el Kit de Identidad del Setup.
 
-Nuestras tarifas base financian la *ingeniería de software*: la programación en React/Shopify, la velocidad de carga, la telemetría de conversión y la integración de pasarelas. ⚙️`
+Si te falta alguno, el Kit lo resuelve antes de diseñar tu web. 🎨`
         },
 
         {
