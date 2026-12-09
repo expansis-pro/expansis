@@ -95,13 +95,13 @@ export default function Home() {
                 </div>
             </section>
 
-            {/* --- 2. EL MÉTODO: Flujo del Ecosistema --- */}
+            {/* --- 2. LA OFERTA PRINCIPAL: Planes por tamaño de negocio --- */}
+            <EcosystemPricing />
+
+            {/* --- 3. EL MÉTODO: Flujo del Ecosistema --- */}
             <div id="ecosystem-flow">
                 <EcosystemFlow />
             </div>
-
-            {/* --- 3. LA OFERTA PRINCIPAL: Planes por Perfil de Cliente --- */}
-            <EcosystemPricing />
 
 
             {/* --- 5. CASOS DE ÉXITO --- */}
