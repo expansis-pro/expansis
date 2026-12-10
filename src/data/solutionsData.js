@@ -238,21 +238,21 @@ export const solutionsData = [
         ],
 
         demo: {
-            title: "Tienda demo: venta de pallets y lotes",
-            description: "Una tienda Shopify armada por nuestro equipo para que veas en la práctica cómo funciona: catálogo, ficha de producto, despacho y pago de prueba.",
+            title: "Tienda demo: artículos varios",
+            description: "Una tienda Shopify armada por nuestro equipo para que veas en la práctica cómo funciona: 20 productos en 7 categorías, ofertas, ficha de producto, despacho y pago de prueba.",
             url: "https://pallets-y-lotes-demo.myshopify.com",
             password: "demo2026",
             images: [
-                { src: "/assets/images/demo-shopify-portada.webp", alt: "Portada de la tienda demo de pallets y lotes en Shopify", caption: "Portada y categorías" },
-                { src: "/assets/images/demo-shopify-ficha.webp", alt: "Ficha de producto con contenido del lote, precio por unidad y valor de referencia", caption: "Ficha con precio por unidad" },
-                { src: "/assets/images/demo-shopify-catalogo.webp", alt: "Catálogo de la tienda demo con filtros por rubro y estado", caption: "Catálogo con filtros" }
+                { src: "/assets/images/demo-shopify-portada.webp", alt: "Portada de la tienda demo de artículos varios en Shopify, con beneficios de despacho, retiro, cambios y facturación", caption: "Portada y beneficios" },
+                { src: "/assets/images/demo-shopify-ficha.webp", alt: "Ficha de producto con precio de oferta y etiqueta con referencia, estado y dimensiones", caption: "Ficha de producto" },
+                { src: "/assets/images/demo-shopify-catalogo.webp", alt: "Catálogo de la tienda demo con filtros por categoría y precio", caption: "Catálogo con filtros" }
             ],
             features: [
-                "Fichas con unidades, estado y precio por unidad",
-                "Filtros por rubro y estado de la mercadería",
-                "Despacho por zona y peso + retiro en bodega",
+                "Fichas con qué incluye, estado y dimensiones",
+                "Categorías, ofertas y filtros en el catálogo",
+                "Despacho por zona y peso + retiro en tienda",
                 "Precios con IVA incluido en pesos chilenos",
-                "Cotización por WhatsApp para compras por volumen",
+                "Consulta por WhatsApp desde cada producto",
                 "Diseño de la tienda adaptado a la marca"
             ],
             disclaimer: "Marca, productos y precios ficticios. El pago funciona solo con tarjetas de prueba."
