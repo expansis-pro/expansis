@@ -29,7 +29,7 @@ export default function BlogExplorer({ posts }) {
 
 	return (
 		<>
-			<div className='border border-white/15 bg-[#0d121d] mb-12'>
+			<div className='border border-white/15 bg-[#1A1C21] mb-12'>
 				<div className='grid grid-cols-1 sm:grid-cols-12 divide-y sm:divide-y-0 sm:divide-x divide-white/15 items-center border-b border-white/15'>
 					<div className='sm:col-span-7 lg:col-span-8 p-4 flex items-center gap-3'>
 						<span className='font-mono text-xs text-zinc-500'>SEARCH:</span>
@@ -49,7 +49,7 @@ export default function BlogExplorer({ posts }) {
 								value={sortOrder}
 								onChange={(e) => setSortOrder(e.target.value)}
 								aria-label='Ordenar artículos'
-								className='w-full sm:w-auto appearance-none bg-[#07090e] text-zinc-200 border border-white/15 px-3 py-1.5 pr-8 font-mono text-[11px] uppercase tracking-wider rounded-none focus:outline-none focus:border-primario cursor-pointer transition-colors'>
+								className='w-full sm:w-auto appearance-none bg-[#111317] text-zinc-200 border border-white/15 px-3 py-1.5 pr-8 font-mono text-[11px] uppercase tracking-wider rounded-none focus:outline-none focus:border-primario cursor-pointer transition-colors'>
 								<option value='recent'>Más recientes</option>
 								<option value='oldest'>Más antiguos</option>
 							</select>
@@ -76,12 +76,12 @@ export default function BlogExplorer({ posts }) {
 			</div>
 
 			{filteredPosts.length === 0 ? (
-				<div className='p-16 border border-white/15 bg-[#0d121d] text-center'>
+				<div className='p-16 border border-white/15 bg-[#1A1C21] text-center'>
 					<span className='font-mono text-xs text-zinc-500 block mb-2'>[ 0 RESULTADOS ]</span>
 					<p className='text-zinc-400 text-sm font-light'>No encontramos artículos para los criterios especificados.</p>
 				</div>
 			) : (
-				<div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 border border-white/15 divide-y md:divide-y-0 md:border-r-0 bg-[#0f1420]'>
+				<div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 border border-white/15 divide-y md:divide-y-0 md:border-r-0 bg-[#1E2025]'>
 					{filteredPosts.map((post) => (
 						<Link
 							key={post.id}

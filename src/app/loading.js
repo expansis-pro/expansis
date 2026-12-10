@@ -15,7 +15,7 @@ export default function Loading() {
     }, []);
 
     return (
-        <div className="flex flex-col items-center justify-center min-h-[70vh] bg-[#07090e] text-zinc-300 font-mono">
+        <div className="flex flex-col items-center justify-center min-h-[70vh] bg-[#111317] text-zinc-300 font-mono">
             <div className="animate-spin rounded-none h-12 w-12 border-2 border-primario border-t-transparent mb-4"></div>
             <p className="text-xs uppercase tracking-[0.2em] text-zinc-400">Cargando infraestructura...</p>
 

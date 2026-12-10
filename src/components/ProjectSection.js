@@ -32,7 +32,7 @@ export default function ProjectSection({
     const remainingCount = baseProjects.length - initialCount;
 
     return (
-        <section className="py-24 bg-[#0a0d14] text-white border-b border-white/10">
+        <section className="py-24 bg-[#15171B] text-white border-b border-white/10">
             <div className="container-pro max-w-6xl mx-auto px-4">
 
                 {/* Cabecera de Sección */}
@@ -57,7 +57,7 @@ export default function ProjectSection({
                     {displayedProjects.map((project, idx) => (
                         <div
                             key={project.id}
-                            className="border border-white/15 bg-[#0f1420] flex flex-col justify-between group hover:border-white/30 transition-colors"
+                            className="border border-white/15 bg-[#1E2025] flex flex-col justify-between group hover:border-white/30 transition-colors"
                         >
                             {/* Imagen a Color con Zoom Suave */}
                             <div className="relative aspect-[16/10] overflow-hidden border-b border-white/10 bg-black">

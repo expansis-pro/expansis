@@ -1,6 +1,6 @@
 // app/layout.js
 import Script from 'next/script';
-import { Montserrat } from 'next/font/google';
+import { Inter } from 'next/font/google';
 import './globals.css';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
@@ -8,10 +8,12 @@ import ContactFloating from '@/components/ContactFloating'; // 👈 Reemplazo de
 import ContactDrawer from '@/components/ContactDrawer';     // 👈 Montaje del Panel Off-Canvas
 import AgencySchema from '@/components/SEO/AgencySchema';
 
-const montserrat = Montserrat({
+// Guía de marca: sans del sistema (SF Pro en Mac) con Inter como respaldo.
+const inter = Inter({
     subsets: ['latin'],
-    weight: ['300', '400', '500', '600', '700', '800'],
-    variable: '--font-montserrat',
+    weight: ['300', '400', '500', '600', '700'],
+    variable: '--font-inter',
+    display: 'swap',
 });
 
 export const metadata = {
@@ -26,7 +28,7 @@ export default function RootLayout({ children }) {
     const GTM_ID = 'GTM-TQ3BF3B6';
 
     return (
-        <html lang="es" className={montserrat.className}>
+        <html lang="es" className={inter.variable}>
             <head>
                 {/* Google Tag Manager — lo más arriba posible en <head> */}
                 <Script
@@ -78,7 +80,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 </noscript>
 
             </head>
-            <body className="bg-[#07090e] text-white min-h-screen flex flex-col antialiased selection:bg-primario selection:text-white">
+            <body className="bg-[#111317] text-white min-h-screen flex flex-col antialiased selection:bg-primario selection:text-white">
                 <noscript>
                     <iframe
                         src={`https://www.googletagmanager.com/ns.html?id=${GTM_ID}`}
@@ -90,7 +92,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 </noscript>
                 <AgencySchema />
                 <Navbar />
-                <main className="flex-grow flex flex-col bg-[#07090e]">
+                <main className="flex-grow flex flex-col bg-[#111317]">
                     {children}
                 </main>
                 <ContactFloating />

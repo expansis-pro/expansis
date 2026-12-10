@@ -48,15 +48,15 @@ export default async function SolutionDetailPage({ params }) {
     const solutionFaqs = getFaqsBySolutionSlug(solution.slug);
 
     return (
-        <main className="min-h-screen bg-[#07090e] text-white">
+        <main className="min-h-screen bg-[#111317] text-white">
             {/* 1. HERO INMERSIVO */}
-            <section className="relative pt-36 pb-24 px-4 border-b border-white/10 bg-[#0a0d14] overflow-hidden">
+            <section className="relative pt-36 pb-24 px-4 border-b border-white/10 bg-[#15171B] overflow-hidden">
                 <img
                     src={bgImage}
                     alt={solution.title}
                     className="absolute inset-0 z-0 w-full h-full object-cover opacity-15 grayscale contrast-125 pointer-events-none"
                 />
-                <div className="absolute inset-0 z-0 bg-gradient-to-t from-[#0a0d14] via-[#0a0d14]/85 to-[#07090e]/70 pointer-events-none" />
+                <div className="absolute inset-0 z-0 bg-gradient-to-t from-[#15171B] via-[#15171B]/85 to-[#111317]/70 pointer-events-none" />
 
                 <div className="container-pro max-w-5xl mx-auto relative z-10">
                     <div className="flex items-center gap-3 mb-6">
@@ -94,7 +94,7 @@ export default async function SolutionDetailPage({ params }) {
                 </div>
             </section>
             {/* 3. ALCANCE TÉCNICO Y FINANCIERO */}
-            <section id="alcance-tecnico" className="py-20 bg-[#0a0d14] border-b border-white/10 relative overflow-hidden">
+            <section id="alcance-tecnico" className="py-20 bg-[#15171B] border-b border-white/10 relative overflow-hidden">
                 <div className="container-pro max-w-6xl mx-auto px-4 relative z-10">
                     <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
                         {/* Izquierda: Entregables */}
@@ -115,7 +115,7 @@ export default async function SolutionDetailPage({ params }) {
                                     </li>
                                 ))}
                             </ul>
-                            <div className="p-4 border border-white/10 bg-[#0f1420] text-xs font-light text-zinc-400 flex items-start gap-3">
+                            <div className="p-4 border border-white/10 bg-[#1E2025] text-xs font-light text-zinc-400 flex items-start gap-3">
                                 <span className="text-primario font-mono text-sm leading-none shrink-0">■</span>
                                 <span>Propiedad total: Expansis Pro no retiene activos. El cliente mantiene la titularidad absoluta sobre repositorios de código, accesos a paneles y cuentas publicitarias.</span>
                             </div>
@@ -157,7 +157,7 @@ export default async function SolutionDetailPage({ params }) {
                 </div>
             </section>
             {/* 2. DOLORES Y SOLUCIÓN */}
-            <section className="py-20 bg-[#07090e] border-b border-white/10">
+            <section className="py-20 bg-[#111317] border-b border-white/10">
                 <div className="container-pro max-w-5xl mx-auto px-4">
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-16">
                         <div>
@@ -199,7 +199,7 @@ export default async function SolutionDetailPage({ params }) {
 
 
             {/* 4. FASES DE IMPLEMENTACIÓN */}
-            <section className="py-20 bg-[#080b11] border-b border-white/10">
+            <section className="py-20 bg-[#15171B] border-b border-white/10">
                 <div className="container-pro max-w-5xl mx-auto px-4">
                     <div className="flex items-end justify-between mb-8 sm:mb-12">
                         <div>
@@ -219,7 +219,7 @@ export default async function SolutionDetailPage({ params }) {
                         {solution.phases.map((ph, idx) => (
                             <div
                                 key={idx}
-                                className="p-6 border border-white/10 bg-[#0a0d14] hover:bg-[#0f1420] transition-colors group min-w-[240px] sm:min-w-[260px] md:min-w-0 shrink-0 snap-start flex flex-col justify-between"
+                                className="p-6 border border-white/10 bg-[#15171B] hover:bg-[#1E2025] transition-colors group min-w-[240px] sm:min-w-[260px] md:min-w-0 shrink-0 snap-start flex flex-col justify-between"
                             >
                                 <div>
                                     <span className="font-mono text-3xl font-bold text-white/10 group-hover:text-primario/30 transition-colors block mb-4">
@@ -238,7 +238,7 @@ export default async function SolutionDetailPage({ params }) {
             <DemoShowcase demo={solution.demo} />
 
             {/* 5. CONDICIONES (el detalle está en las preguntas frecuentes de abajo) */}
-            <section className="py-8 bg-[#0a0d14] border-b border-white/10">
+            <section className="py-8 bg-[#15171B] border-b border-white/10">
                 <div className="container-pro max-w-5xl mx-auto px-4">
                     <p className="text-xs text-zinc-500 font-light">
                         {pricingTerms} · Pauta aparte, la pagas directo a Google o Meta · Más detalles en las preguntas frecuentes de abajo.

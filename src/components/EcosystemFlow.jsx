@@ -72,7 +72,7 @@ export default function EcosystemFlow() {
 	const currentStep = ecosystemSteps.find((step) => step.id === activeStep) || ecosystemSteps[0];
 
 	return (
-		<section id='ecosystem-flow' className='py-20 md:py-24 bg-[#080b11] text-white border-b border-white/10'>
+		<section id='ecosystem-flow' className='py-20 md:py-24 bg-[#15171B] text-white border-b border-white/10'>
 			<div className='container-pro max-w-6xl mx-auto px-4'>
 				{/* Cabecera Técnica */}
 				<div className='flex flex-col md:flex-row md:items-end justify-between mb-12 md:mb-16 pb-6 md:pb-8 border-b border-white/10 gap-4 md:gap-6'>
@@ -95,7 +95,7 @@ export default function EcosystemFlow() {
 				{/* Grilla Modular: Riel corredizo en Mobile + Lista vertical en Desktop */}
 				<div className='grid grid-cols-1 lg:grid-cols-12 gap-8 items-start'>
 					{/* Selector de Fases */}
-					<div className='lg:col-span-5 flex lg:flex-col overflow-x-auto lg:overflow-visible no-scrollbar snap-x snap-mandatory border border-white/15 bg-[#0d121d] divide-x lg:divide-x-0 lg:divide-y divide-white/15'>
+					<div className='lg:col-span-5 flex lg:flex-col overflow-x-auto lg:overflow-visible no-scrollbar snap-x snap-mandatory border border-white/15 bg-[#1A1C21] divide-x lg:divide-x-0 lg:divide-y divide-white/15'>
 						{ecosystemSteps.map((step) => {
 							const isActive = activeStep === step.id;
 							return (
@@ -131,10 +131,10 @@ export default function EcosystemFlow() {
 								animate={{ opacity: 1, x: 0 }}
 								exit={{ opacity: 0, x: -10 }}
 								transition={{ duration: 0.2 }}
-								className='relative border border-white/15 bg-[#0f1420] p-6 sm:p-10 flex flex-col justify-between min-h-[420px] sm:min-h-[460px] overflow-hidden'>
+								className='relative border border-white/15 bg-[#1E2025] p-6 sm:p-10 flex flex-col justify-between min-h-[420px] sm:min-h-[460px] overflow-hidden'>
 								{/* Capa de Imagen de Fondo */}
 								<img src={currentStep.image} alt={currentStep.title} className='absolute inset-0 z-0 w-full h-full object-cover opacity-20 contrast-125 pointer-events-none' />
-								<div className='absolute inset-0 z-0 bg-gradient-to-t from-[#0f1420] via-[#0f1420]/90 to-[#0f1420]/60 pointer-events-none' />
+								<div className='absolute inset-0 z-0 bg-gradient-to-t from-[#1E2025] via-[#1E2025]/90 to-[#1E2025]/60 pointer-events-none' />
 
 								{/* Contenido en Primer Plano */}
 								<div className='relative z-10'>

@@ -20,7 +20,7 @@ export default async function BlogPostPage({ params }) {
         .filter((p) => p.category === post.category && p.slug !== post.slug)
         .slice(0, 3);
     return (
-        <main className="min-h-screen bg-[#07090e] text-white scroll-smooth">
+        <main className="min-h-screen bg-[#111317] text-white scroll-smooth">
             <JsonLd
                 type="BlogPosting"
                 data={{
@@ -44,7 +44,7 @@ export default async function BlogPostPage({ params }) {
             />
 
             {/* Cabecera Técnica del Artículo (Hero Inmersivo con Imagen de Fondo) */}
-            <section className="relative pt-36 pb-24 px-4 border-b border-white/10 bg-[#0a0d14] overflow-hidden">
+            <section className="relative pt-36 pb-24 px-4 border-b border-white/10 bg-[#15171B] overflow-hidden">
                 {/* Capa de Imagen de Fondo */}
                 {post.image && (
                     <>
@@ -54,7 +54,7 @@ export default async function BlogPostPage({ params }) {
                             className="absolute inset-0 z-0 w-full h-full object-cover opacity-25 pointer-events-none"
                         />
                         {/* Velo oscuro para contraste y legibilidad */}
-                        <div className="absolute inset-0 z-0 bg-gradient-to-t from-[#07090e] via-[#0a0d14]/90 to-[#07090e]/75 pointer-events-none" />
+                        <div className="absolute inset-0 z-0 bg-gradient-to-t from-[#111317] via-[#15171B]/90 to-[#111317]/75 pointer-events-none" />
                     </>
                 )}
 
@@ -104,7 +104,7 @@ export default async function BlogPostPage({ params }) {
             {/* Contenido Editorial del Artículo */}
             <article className="py-20 px-4">
                 <div className="container-pro max-w-4xl mx-auto">
-                    <div className="bg-[#0f1420] p-8 md:p-12 border border-white/15 space-y-6 text-zinc-300 font-light text-base md:text-lg leading-relaxed blog-content-wrapper">
+                    <div className="bg-[#1E2025] p-8 md:p-12 border border-white/15 space-y-6 text-zinc-300 font-light text-base md:text-lg leading-relaxed blog-content-wrapper">
                         <BlogContent content={post.content} sources={post.sources} />
                     </div>
 
@@ -159,7 +159,7 @@ export default async function BlogPostPage({ params }) {
 
             {/* Artículos Relacionados */}
             {relatedPosts.length > 0 && (
-                <section className="py-20 bg-[#080b11] border-t border-white/10">
+                <section className="py-20 bg-[#15171B] border-t border-white/10">
                     <div className="container-pro max-w-6xl mx-auto px-4">
                         <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 pb-6 border-b border-white/10 gap-6">
                             <div>
@@ -179,7 +179,7 @@ export default async function BlogPostPage({ params }) {
                                 <Link
                                     key={related.slug}
                                     href={`/blog/${related.slug}`}
-                                    className="group border border-white/15 bg-[#0f1420] p-6 hover:border-primario/50 transition-colors flex flex-col justify-between"
+                                    className="group border border-white/15 bg-[#1E2025] p-6 hover:border-primario/50 transition-colors flex flex-col justify-between"
                                 >
                                     <div>
                                         <span className="font-mono text-[9px] uppercase tracking-widest text-zinc-500 block mb-3">

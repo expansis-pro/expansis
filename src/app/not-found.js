@@ -3,11 +3,11 @@ import MoveToUrlButton from '@/components/MoveToUrlButton';
 
 export default function NotFound() {
     return (
-        <div className="relative flex flex-col items-center justify-center min-h-screen bg-[#020617] text-white p-6 overflow-hidden">
+        <div className="relative flex flex-col items-center justify-center min-h-screen bg-[#111317] text-white p-6 overflow-hidden">
             <div
                 className="absolute inset-0 z-0 opacity-10"
                 style={{
-                    backgroundImage: 'radial-gradient(#f8fafc 1px, transparent 1px)',
+                    backgroundImage: 'radial-gradient(#FAF9F7 1px, transparent 1px)',
                     backgroundSize: '40px 40px'
                 }}
             ></div>

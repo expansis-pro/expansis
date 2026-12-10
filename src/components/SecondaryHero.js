@@ -3,7 +3,7 @@ import React from 'react';
 
 export default function SecondaryHero({ title, subtitle, icon, img, badge }) {
     return (
-        <section className="relative bg-[#07090e] text-white min-h-[340px] sm:min-h-[380px] flex items-center justify-center text-center px-4 pt-32 pb-20 overflow-hidden border-b border-white/10">
+        <section className="relative bg-[#111317] text-white min-h-[340px] sm:min-h-[380px] flex items-center justify-center text-center px-4 pt-32 pb-20 overflow-hidden border-b border-white/10">
             {img && (
                 <>
                     <img
@@ -13,7 +13,7 @@ export default function SecondaryHero({ title, subtitle, icon, img, badge }) {
                         fetchPriority="high"
                         loading="eager"
                     />
-                    <div className="absolute inset-0 z-10 bg-gradient-to-b from-[#07090e]/60 via-[#07090e]/85 to-[#07090e]" />
+                    <div className="absolute inset-0 z-10 bg-gradient-to-b from-[#111317]/60 via-[#111317]/85 to-[#111317]" />
                 </>
             )}
 

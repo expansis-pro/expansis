@@ -15,9 +15,9 @@ export default function ImageTextCTA({
     secondaryButtonLink,
 }) {
     return (
-        <section className="py-24 bg-[#080b11] text-white border-b border-white/10">
+        <section className="py-24 bg-[#15171B] text-white border-b border-white/10">
             <div className="container-pro max-w-6xl mx-auto px-4">
-                <div className="grid grid-cols-1 lg:grid-cols-12 border border-white/15 bg-[#0d121d]">
+                <div className="grid grid-cols-1 lg:grid-cols-12 border border-white/15 bg-[#1A1C21]">
 
                     {/* Columna Imagen */}
                     <div className="lg:col-span-5 relative min-h-[350px] lg:min-h-[480px] border-b lg:border-b-0 lg:border-r border-white/15 bg-black">

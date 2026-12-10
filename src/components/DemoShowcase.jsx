@@ -5,7 +5,7 @@ export default function DemoShowcase({ demo }) {
     if (!demo) return null;
 
     return (
-        <section id="demo" className="py-20 bg-[#0a0d14] border-b border-white/10">
+        <section id="demo" className="py-20 bg-[#15171B] border-b border-white/10">
             <div className="container-pro max-w-5xl mx-auto px-4">
                 <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
                     <div>
@@ -19,7 +19,7 @@ export default function DemoShowcase({ demo }) {
 
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-10">
                     {demo.images.map((img) => (
-                        <figure key={img.src} className="border border-white/10 bg-[#0f1420]">
+                        <figure key={img.src} className="border border-white/10 bg-[#1E2025]">
                             <div className="aspect-[16/10] overflow-hidden bg-black">
                                 <img
                                     src={img.src}
@@ -38,7 +38,7 @@ export default function DemoShowcase({ demo }) {
                     ))}
                 </div>
 
-                <div className="grid grid-cols-1 md:grid-cols-[1fr_auto] gap-8 items-center p-6 sm:p-8 border border-white/10 bg-[#0f1420]">
+                <div className="grid grid-cols-1 md:grid-cols-[1fr_auto] gap-8 items-center p-6 sm:p-8 border border-white/10 bg-[#1E2025]">
                     <ul className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-2">
                         {demo.features.map((f) => (
                             <li key={f} className="text-xs text-zinc-300 font-light leading-relaxed pl-4 relative">

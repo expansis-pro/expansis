@@ -22,7 +22,7 @@ export const metadata = {
 
 export default function SolucionesHubPage() {
     return (
-        <main className="min-h-screen bg-[#07090e] text-white">
+        <main className="min-h-screen bg-[#111317] text-white">
             <SecondaryHero
                 title="Programas de Ingeniería"
                 subtitle="Infraestructuras digitales completas: desde la arquitectura en React hasta la captación en Google Ads y el control de rentabilidad."
@@ -30,9 +30,9 @@ export default function SolucionesHubPage() {
                 badge="EXPANSIS PRO // SOLUCIONES"
             />
 
-            <section className="py-24 bg-[#0a0d14] border-b border-white/10">
+            <section className="py-24 bg-[#15171B] border-b border-white/10">
                 <div className="container-pro max-w-6xl mx-auto px-4">
-                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 border border-white/15 divide-y md:divide-y-0 md:divide-x divide-white/15 bg-[#0f1420]">
+                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 border border-white/15 divide-y md:divide-y-0 md:divide-x divide-white/15 bg-[#1E2025]">
                         {solutionsData.map((solution, idx) => (
                             <Link
                                 key={solution.slug}
@@ -44,7 +44,7 @@ export default function SolucionesHubPage() {
                                     alt={solution.title}
                                     className="absolute inset-0 z-0 w-full h-full object-cover opacity-15 grayscale contrast-125 group-hover:scale-105 transition-transform duration-500 pointer-events-none"
                                 />
-                                <div className="absolute inset-0 z-0 bg-gradient-to-t from-[#0f1420] via-[#0f1420]/90 to-[#0f1420]/70 pointer-events-none" />
+                                <div className="absolute inset-0 z-0 bg-gradient-to-t from-[#1E2025] via-[#1E2025]/90 to-[#1E2025]/70 pointer-events-none" />
 
                                 <div className="relative z-10">
                                     <div className="flex items-center justify-between mb-8">

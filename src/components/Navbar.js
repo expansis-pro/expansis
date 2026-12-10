@@ -49,7 +49,7 @@ export default function Navbar() {
 	};
 
 	const navClasses = `fixed top-0 left-0 w-full z-50 transition-all duration-200 border-b ${scrolled || menuOpen
-			? 'bg-[#07090e]/95 backdrop-blur-md border-white/15 py-3'
+			? 'bg-[#111317]/95 backdrop-blur-md border-white/15 py-3'
 			: 'bg-transparent border-transparent py-5'
 		}`;
 
@@ -59,15 +59,22 @@ export default function Navbar() {
 				{/* LOGO */}
 				<Link
 					href="/"
-					className="text-xl font-light text-white tracking-tight flex items-center gap-2"
+					className="flex items-center shrink-0"
+					aria-label="Expansis Pro, ir al inicio"
 					onClick={() => {
 						setMenuOpen(false);
 						setSolutionsMenuOpen(false);
 						window.scrollTo({ top: 0, behavior: 'smooth' });
 					}}
 				>
-					<span className="w-2 h-2 bg-primario" />
-					<span>Expansis Pro</span>
+					{/* Logotipo horizontal, versión color-fondo-oscuro (Guía de marca) */}
+					<img
+						src="/brand/ExpansisPro_Horizontal_color-fondo-oscuro.svg"
+						alt="Expansis Pro"
+						width="1160"
+						height="137"
+						className="h-5 sm:h-6 w-auto"
+					/>
 				</Link>
 
 				{/* BOTÓN HAMBURGUESA MÓVIL */}
@@ -124,7 +131,7 @@ export default function Navbar() {
 									animate={{ opacity: 1, y: 0 }}
 									exit={{ opacity: 0, y: 4 }}
 									transition={{ duration: 0.15 }}
-									className="absolute top-full left-0 w-80 bg-[#0d121d] border border-white/15 divide-y divide-white/10 shadow-2xl p-0"
+									className="absolute top-full left-0 w-80 bg-[#1A1C21] border border-white/15 divide-y divide-white/10 shadow-2xl p-0"
 								>
 									{/* ENLACE DIRECTO AL HUB */}
 									<Link
@@ -230,7 +237,7 @@ export default function Navbar() {
 						initial={{ opacity: 0, height: 0 }}
 						animate={{ opacity: 1, height: 'auto' }}
 						exit={{ opacity: 0, height: 0 }}
-						className="md:hidden bg-[#07090e] border-t border-white/10"
+						className="md:hidden bg-[#111317] border-t border-white/10"
 					>
 						<ul className="flex flex-col p-6 space-y-4 font-mono text-xs uppercase tracking-widest text-left divide-y divide-white/10">
 							<li className="pt-2">

@@ -69,59 +69,59 @@ export async function POST(request) {
             reply_to: email,
             subject: `[Nuevo Lead Web] ${name} - ${company || 'Particular'}`,
             html: `
-                <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 24px; border: 1px solid #1f2937; background-color: #0c1018; color: #ffffff;">
-                    <span style="font-size: 11px; font-family: monospace; color: #ff5c00; letter-spacing: 0.2em; text-transform: uppercase;">[ NUEVO CONTACTO ENTRANTE ]</span>
+                <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 24px; border: 1px solid #5A5D63; background-color: #1A1C21; color: #FAF9F7;">
+                    <span style="font-size: 11px; font-family: monospace; color: #D96B27; letter-spacing: 0.2em; text-transform: uppercase;">[ NUEVO CONTACTO ENTRANTE ]</span>
                     <h2 style="font-size: 20px; font-weight: 300; margin-top: 8px; margin-bottom: 24px; border-bottom: 1px solid #374151; padding-bottom: 12px;">Solicitud de Diagnóstico Web</h2>
                     
                     <table style="width: 100%; border-collapse: collapse; font-size: 14px; margin-bottom: 24px;">
                         <tr>
-                            <td style="padding: 8px 0; color: #9ca3af; width: 40%;">Nombre:</td>
-                            <td style="padding: 8px 0; font-weight: bold; color: #ffffff;">${name}</td>
+                            <td style="padding: 8px 0; color: #A9AAB0; width: 40%;">Nombre:</td>
+                            <td style="padding: 8px 0; font-weight: bold; color: #FAF9F7;">${name}</td>
                         </tr>
                         <tr>
-                            <td style="padding: 8px 0; color: #9ca3af;">Empresa / Razón Social:</td>
-                            <td style="padding: 8px 0; color: #ffffff;">${company || 'No especificada'}</td>
+                            <td style="padding: 8px 0; color: #A9AAB0;">Empresa / Razón Social:</td>
+                            <td style="padding: 8px 0; color: #FAF9F7;">${company || 'No especificada'}</td>
                         </tr>
                         <tr>
-                            <td style="padding: 8px 0; color: #9ca3af;">Email:</td>
-                            <td style="padding: 8px 0;"><a href="mailto:${email}" style="color: #ff5c00; text-decoration: none;">${email}</a></td>
+                            <td style="padding: 8px 0; color: #A9AAB0;">Email:</td>
+                            <td style="padding: 8px 0;"><a href="mailto:${email}" style="color: #D96B27; text-decoration: none;">${email}</a></td>
                         </tr>
                         <tr>
-                            <td style="padding: 8px 0; color: #9ca3af;">Teléfono:</td>
-                            <td style="padding: 8px 0;"><a href="tel:${phone}" style="color: #ffffff; text-decoration: none;">${phone}</a></td>
+                            <td style="padding: 8px 0; color: #A9AAB0;">Teléfono:</td>
+                            <td style="padding: 8px 0;"><a href="tel:${phone}" style="color: #FAF9F7; text-decoration: none;">${phone}</a></td>
                         </tr>
                         <tr>
-                            <td style="padding: 8px 0; color: #9ca3af;">Sitio Web / Redes:</td>
-                            <td style="padding: 8px 0; color: #ffffff;">${websiteUrl ? `<a href="${websiteUrl.startsWith('http') ? websiteUrl : `https://${websiteUrl}`}" target="_blank" style="color: #ff5c00; text-decoration: none;">${websiteUrl}</a>` : 'No indicada'}</td>
+                            <td style="padding: 8px 0; color: #A9AAB0;">Sitio Web / Redes:</td>
+                            <td style="padding: 8px 0; color: #FAF9F7;">${websiteUrl ? `<a href="${websiteUrl.startsWith('http') ? websiteUrl : `https://${websiteUrl}`}" target="_blank" style="color: #D96B27; text-decoration: none;">${websiteUrl}</a>` : 'No indicada'}</td>
                         </tr>
                         <tr>
-                            <td style="padding: 8px 0; color: #9ca3af;">Programa de Interés:</td>
-                            <td style="padding: 8px 0; color: #ff5c00; font-weight: bold;">${selectedServices}</td>
+                            <td style="padding: 8px 0; color: #A9AAB0;">Programa de Interés:</td>
+                            <td style="padding: 8px 0; color: #D96B27; font-weight: bold;">${selectedServices}</td>
                         </tr>
                         <tr>
-                            <td style="padding: 8px 0; color: #9ca3af;">Situación Actual:</td>
-                            <td style="padding: 8px 0; color: #ffffff;">${currentStatus || 'No indicada'}</td>
+                            <td style="padding: 8px 0; color: #A9AAB0;">Situación Actual:</td>
+                            <td style="padding: 8px 0; color: #FAF9F7;">${currentStatus || 'No indicada'}</td>
                         </tr>
                         <tr>
-                            <td style="padding: 8px 0; color: #9ca3af;">Inversión Estimada:</td>
-                            <td style="padding: 8px 0; color: #ffffff;">${budgetRange || 'A evaluar'}</td>
+                            <td style="padding: 8px 0; color: #A9AAB0;">Inversión Estimada:</td>
+                            <td style="padding: 8px 0; color: #FAF9F7;">${budgetRange || 'A evaluar'}</td>
                         </tr>
                         ${timeline ? `
                         <tr>
-                            <td style="padding: 8px 0; color: #9ca3af;">Plazo Estimado:</td>
-                            <td style="padding: 8px 0; color: #ffffff;">${timeline}</td>
+                            <td style="padding: 8px 0; color: #A9AAB0;">Plazo Estimado:</td>
+                            <td style="padding: 8px 0; color: #FAF9F7;">${timeline}</td>
                         </tr>
                         ` : ''}
                     </table>
 
-                    <div style="background-color: #111827; border-left: 3px solid #ff5c00; padding: 16px; margin-bottom: 20px;">
-                        <span style="font-size: 11px; font-family: monospace; color: #9ca3af; text-transform: uppercase; display: block; margin-bottom: 6px;">Detalle del Requerimiento:</span>
+                    <div style="background-color: #1E2025; border-left: 3px solid #D96B27; padding: 16px; margin-bottom: 20px;">
+                        <span style="font-size: 11px; font-family: monospace; color: #A9AAB0; text-transform: uppercase; display: block; margin-bottom: 6px;">Detalle del Requerimiento:</span>
                         <p style="margin: 0; font-size: 14px; line-height: 1.6; color: #f3f4f6; white-space: pre-wrap;">${message}</p>
                     </div>
 
-                    <p style="font-size: 11px; color: #6b7280; font-family: monospace; text-align: center; margin: 0; border-top: 1px solid #1f2937; padding-top: 16px;">
+                    <p style="font-size: 11px; color: #6b7280; font-family: monospace; text-align: center; margin: 0; border-top: 1px solid #5A5D63; padding-top: 16px;">
                         Expansis Pro // Agencia de Desarrollo Web y Marketing Digital en Chile //
-                        <a href="https://expansispro.com" target="_blank" style="color: #ff5c00; text-decoration: none;">expansispro.com</a>
+                        <a href="https://expansispro.com" target="_blank" style="color: #D96B27; text-decoration: none;">expansispro.com</a>
                     </p>
                 </div>
             `

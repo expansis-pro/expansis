@@ -17,7 +17,7 @@ export default function SolutionFaqs({ faqs = [], solutionTitle = '' }) {
 	const displayedFaqs = showAll ? faqs : faqs.slice(0, initialFaqsToShow);
 
 	return (
-		<section className='py-20 bg-[#07090e] border-b border-white/10'>
+		<section className='py-20 bg-[#111317] border-b border-white/10'>
 			<div className='container-pro max-w-4xl mx-auto px-4'>
 				<span className='font-mono text-[10px] uppercase tracking-[0.25em] text-primario block mb-2'>[ DUDAS FRECUENTES // {solutionTitle.toUpperCase()} ]</span>
 				<h2 className='text-2xl sm:text-3xl font-light text-white mb-10'>Preguntas sobre este programa</h2>

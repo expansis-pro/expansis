@@ -8,12 +8,12 @@
             "type": "image/x-icon"
         },
         {
-            "src": "./favicon/logo192.png",
+            "src": "./favicon/android-chrome-192x192.png",
             "type": "image/png",
             "sizes": "192x192"
         },
         {
-            "src": "./favicon/logo512.png",
+            "src": "./favicon/android-chrome-512x512.png",
             "type": "image/png",
             "sizes": "512x512"
         },
@@ -35,6 +35,6 @@
     ],
     "start_url": ".",
     "display": "standalone",
-    "theme_color": "#f27405",
-    "background_color": "#f27405"
+    "theme_color": "#111317",
+    "background_color": "#111317"
 }

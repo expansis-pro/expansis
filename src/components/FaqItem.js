@@ -9,7 +9,7 @@ export default function FaqItem({ question, answer, isOpen, onToggle, index }) {
     const formattedIndex = typeof index === 'number' ? (index + 1).toString().padStart(2, '0') : null;
 
     return (
-        <div className={`border transition-all duration-200 ${isOpen ? 'border-white/30 bg-[#0f1420]' : 'border-white/10 bg-[#0d121d] hover:border-white/20'}`}>
+        <div className={`border transition-all duration-200 ${isOpen ? 'border-white/30 bg-[#1E2025]' : 'border-white/10 bg-[#1A1C21] hover:border-white/20'}`}>
             <button
                 onClick={onToggle}
                 aria-expanded={isOpen}

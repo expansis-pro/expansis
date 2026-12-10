@@ -22,7 +22,7 @@ export default function BlogSortSelector({ sortOrder, onSortChange, totalResults
 						id='sort-order'
 						value={sortOrder}
 						onChange={(e) => onSortChange(e.target.value)}
-						className='appearance-none bg-[#0d121d] text-zinc-200 border border-white/15 px-4 py-2 pr-9 text-xs font-mono uppercase tracking-wider rounded-none focus:outline-none focus:border-primario cursor-pointer transition-colors'>
+						className='appearance-none bg-[#1A1C21] text-zinc-200 border border-white/15 px-4 py-2 pr-9 text-xs font-mono uppercase tracking-wider rounded-none focus:outline-none focus:border-primario cursor-pointer transition-colors'>
 						<option value='recent'>Más recientes primero</option>
 						<option value='oldest'>Más antiguos primero</option>
 					</select>

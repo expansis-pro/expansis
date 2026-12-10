@@ -51,7 +51,7 @@ export default function ContactPage() {
             />
 
 
-            <section className="py-16 md:py-24 px-4 sm:px-6 lg:px-8 bg-[#0a0d14] border-t border-white/10">
+            <section className="py-16 md:py-24 px-4 sm:px-6 lg:px-8 bg-[#15171B] border-t border-white/10">
                 <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
 
                     {/* COLUMNA IZQUIERDA: DIAGNÓSTICO Y DATOS INSTITUCIONALES (lg:col-span-5) */}
@@ -71,7 +71,7 @@ export default function ContactPage() {
                         {/* PASOS DE LA SESIÓN DE DIAGNÓSTICO */}
                         <div className="space-y-4">
                             {diagnosisSteps.map((step, idx) => (
-                                <div key={idx} className="flex gap-4 items-start bg-[#0f1420] p-5 border border-white/10">
+                                <div key={idx} className="flex gap-4 items-start bg-[#1E2025] p-5 border border-white/10">
                                     <div className="w-10 h-10 bg-primario/10 border border-primario/30 text-primario flex items-center justify-center font-mono font-bold text-sm shrink-0">
                                         {step.number}
                                     </div>
@@ -88,7 +88,7 @@ export default function ContactPage() {
                         </div>
 
                         {/* CANALES FORMALES Y COBERTURA */}
-                        <div className="bg-[#0f1420] p-6 border border-white/10 space-y-4">
+                        <div className="bg-[#1E2025] p-6 border border-white/10 space-y-4">
                             <h3 className="text-xs uppercase tracking-widest font-mono text-zinc-300">
                                 Cobertura & Canales Institucionales
                             </h3>
@@ -112,7 +112,7 @@ export default function ContactPage() {
                     </div>
 
                     {/* COLUMNA DERECHA: FORMULARIO PRINCIPAL (lg:col-span-7) */}
-                    <div className="lg:col-span-7 bg-[#0f1420] p-8 md:p-12 border border-white/15 relative">
+                    <div className="lg:col-span-7 bg-[#1E2025] p-8 md:p-12 border border-white/15 relative">
                         <div className="mb-8">
                             <span className="text-primario uppercase tracking-widest text-xs font-mono block mb-1">
                                 [ FORMULARIO DE EVALUACIÓN ]

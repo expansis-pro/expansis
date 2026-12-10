@@ -3,13 +3,22 @@
 @tailwind utilities;
 
 @layer base {
+	/* Guía de marca Expansis Pro · paleta web */
+	:root {
+		--ep-cobre: #D96B27;
+		--ep-grafito: #2D2D2D;
+		--ep-blanco: #FAF9F7;
+		--ep-fondo-oscuro: #111317;
+		--ep-gris-claro: #A9AAB0;
+		--ep-linea: #5A5D63;
+	}
 	html {
-		background-color: #07090e;
-		color: #ffffff;
+		background-color: #111317;
+		color: #FAF9F7;
 	}
 	body {
-		@apply font-sans font-light text-white bg-[#07090e];
-		background-color: #07090e;
+		@apply font-sans font-light text-white bg-[#111317];
+		background-color: #111317;
 	}
 	h1 {
 		@apply text-4xl sm:text-4xl md:text-5xl leading-tight;

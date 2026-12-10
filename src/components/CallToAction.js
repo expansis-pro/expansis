@@ -15,9 +15,9 @@ export default function CallToAction({ title, description, serviceName = "Inform
     };
 
     return (
-        <section id="call-to-action" className="py-24 bg-[#0a0d14] text-white">
+        <section id="call-to-action" className="py-24 bg-[#15171B] text-white">
             <div className="container-pro max-w-5xl mx-auto px-4">
-                <div className="border border-white/15 bg-[#0f1420] p-8 sm:p-16 text-center relative">
+                <div className="border border-white/15 bg-[#1E2025] p-8 sm:p-16 text-center relative">
 
                     <span className="font-mono text-xs uppercase tracking-[0.25em] text-primario block mb-3">
                         [ INICIO DE EVALUACIÓN ]

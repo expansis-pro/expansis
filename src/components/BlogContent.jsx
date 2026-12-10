@@ -84,7 +84,7 @@ export default function BlogContent({ content = [], sources = [] }) {
           <sup class="ml-0.5">
             <a href="#fuente-${num}" class="text-primario font-bold hover:underline cursor-pointer transition-colors">[${num}]</a>
           </sup>
-          <span class="pointer-events-none opacity-0 group-hover/cite:opacity-100 group-hover/cite:pointer-events-auto transition-opacity duration-150 absolute bottom-full left-1/2 -translate-x-1/2 mb-2 bg-[#0d121d] text-white text-xs rounded-none shadow-2xl border border-white/20 px-4 py-3 z-50 whitespace-nowrap max-w-xs sm:max-w-md md:max-w-lg flex items-center gap-3">
+          <span class="pointer-events-none opacity-0 group-hover/cite:opacity-100 group-hover/cite:pointer-events-auto transition-opacity duration-150 absolute bottom-full left-1/2 -translate-x-1/2 mb-2 bg-[#1A1C21] text-white text-xs rounded-none shadow-2xl border border-white/20 px-4 py-3 z-50 whitespace-nowrap max-w-xs sm:max-w-md md:max-w-lg flex items-center gap-3">
             <span class="absolute top-full left-0 w-full h-3 bg-transparent block"></span>
             <span class="font-mono font-bold text-primario bg-primario/10 px-2 py-0.5 border border-primario/30 text-[10px] shrink-0">Fuente [${num}]</span>
             <strong class="text-white font-medium shrink-0">${source.name}</strong>
@@ -92,7 +92,7 @@ export default function BlogContent({ content = [], sources = [] }) {
             <a href="${source.url}" target="_blank" rel="noopener noreferrer" class="text-zinc-400 hover:text-primario ml-1 shrink-0">
               <i class="fa-solid fa-arrow-up-right-from-square text-[9px]"></i>
             </a>
-            <span class="absolute top-full left-1/2 -translate-x-1/2 border-[5px] border-transparent border-t-[#0d121d] block h-0 w-0 z-20"></span>
+            <span class="absolute top-full left-1/2 -translate-x-1/2 border-[5px] border-transparent border-t-[#1A1C21] block h-0 w-0 z-20"></span>
             <span class="absolute top-[101%] left-1/2 -translate-x-1/2 border-[6px] border-transparent border-t-white/20 block h-0 w-0 z-10"></span>
           </span>
         </span>
@@ -106,7 +106,7 @@ export default function BlogContent({ content = [], sources = [] }) {
 				<React.Fragment key={idx}>
 					{/* Índice sobrio con bordes rectos integrado al diseño */}
 					{idx === firstHeadingIndex && headings.length >= 2 && (
-						<nav aria-label='Índice del contenido' className='border border-white/15 bg-[#0d121d] p-5 sm:p-6 my-8 rounded-none text-white relative shadow-lg'>
+						<nav aria-label='Índice del contenido' className='border border-white/15 bg-[#1A1C21] p-5 sm:p-6 my-8 rounded-none text-white relative shadow-lg'>
 							<div className='flex items-center justify-between pb-3 mb-4 border-b border-white/10'>
 								<span className='font-mono text-[10px] sm:text-[11px] text-primario uppercase tracking-[0.25em] font-semibold flex items-center gap-2'>
 									<span className='w-1.5 h-1.5 bg-primario inline-block'></span>[ CONTENIDO DEL ARTÍCULO ]

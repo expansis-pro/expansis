@@ -16,7 +16,7 @@ export default function RecentPosts() {
     }, []);
 
     return (
-        <section id="recent-posts" className="py-24 bg-[#0a0d14] text-white border-b border-white/10">
+        <section id="recent-posts" className="py-24 bg-[#15171B] text-white border-b border-white/10">
             <div className="container-pro max-w-6xl mx-auto px-4">
 
                 {/* Cabecera Técnica */}
@@ -39,7 +39,7 @@ export default function RecentPosts() {
                 </div>
 
                 {/* Grilla Modular de Artículos */}
-                <div className="grid grid-cols-1 md:grid-cols-3 border border-white/15 divide-y md:divide-y-0 md:divide-x divide-white/15 bg-[#0f1420]">
+                <div className="grid grid-cols-1 md:grid-cols-3 border border-white/15 divide-y md:divide-y-0 md:divide-x divide-white/15 bg-[#1E2025]">
                     {recent.map((post, idx) => (
                         <Link
                             key={post.id}

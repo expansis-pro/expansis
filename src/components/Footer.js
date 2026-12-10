@@ -18,15 +18,21 @@ export default function Footer() {
 	};
 
 	return (
-		<footer className="bg-[#07090e] text-white border-t border-white/10 pt-20 pb-12">
+		<footer className="bg-[#111317] text-white border-t border-white/10 pt-20 pb-12">
 			<div className="container-pro max-w-6xl mx-auto px-4">
 				<div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 pb-16 border-b border-white/10">
 
 					{/* Columna 1: Marca & Misión */}
 					<div className="lg:col-span-5 space-y-4">
-						<Link href="/" className="text-xl font-light tracking-tight text-white flex items-center gap-2">
-							<span className="w-2 h-2 bg-primario" />
-							<span>Expansis Pro</span>
+						<Link href="/" className="inline-flex items-center pb-2" aria-label="Expansis Pro, ir al inicio">
+							{/* Logotipo con descriptor, versión color-fondo-oscuro (Guía de marca) */}
+							<img
+								src="/brand/ExpansisPro_Horizontal-con-descriptor_color-fondo-oscuro.svg"
+								alt="Expansis Pro · Soluciones Digitales"
+								width="1160"
+								height="208"
+								className="h-10 w-auto"
+							/>
 						</Link>
 						<p className="text-xs text-zinc-400 font-light leading-relaxed max-w-sm">
 							Agencia de ingeniería web, captación activa en Google/Meta Ads y telemetría de rentabilidad comercial. Diseñamos activos digitales de alto rendimiento en Chile.

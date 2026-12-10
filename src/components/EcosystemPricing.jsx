@@ -32,7 +32,7 @@ export default function EcosystemPricing() {
 	const currentPlan = plans.find((p) => p.slug === activeTab) || plans[0];
 
 	return (
-		<section id='planes-ecosistema' className='py-20 md:py-24 bg-[#0a0d14] text-white border-t border-b border-white/10'>
+		<section id='planes-ecosistema' className='py-20 md:py-24 bg-[#15171B] text-white border-t border-b border-white/10'>
 			<div className='container-pro max-w-5xl mx-auto px-4'>
 				{/* Cabecera */}
 				<div className='mb-10 md:mb-12'>
@@ -41,7 +41,7 @@ export default function EcosystemPricing() {
 				</div>
 
 				{/* Pestañas */}
-				<div className='flex sm:grid sm:grid-cols-3 overflow-x-auto sm:overflow-visible no-scrollbar snap-x snap-mandatory border border-white/15 bg-[#0d121d] divide-x divide-white/15'>
+				<div className='flex sm:grid sm:grid-cols-3 overflow-x-auto sm:overflow-visible no-scrollbar snap-x snap-mandatory border border-white/15 bg-[#1A1C21] divide-x divide-white/15'>
 					{plans.map((plan) => {
 						const isActive = activeTab === plan.slug;
 						return (
@@ -69,9 +69,9 @@ export default function EcosystemPricing() {
 						animate={{ opacity: 1, y: 0 }}
 						exit={{ opacity: 0, y: -8 }}
 						transition={{ duration: 0.18 }}
-						className='relative border border-t-0 border-white/15 bg-[#0f1420] overflow-hidden'>
+						className='relative border border-t-0 border-white/15 bg-[#1E2025] overflow-hidden'>
 						<img src={currentPlan.image} alt={currentPlan.title} className='absolute inset-0 z-0 w-full h-full object-cover opacity-15 contrast-125 pointer-events-none' />
-						<div className='absolute inset-0 z-0 bg-gradient-to-r from-[#0f1420] via-[#0f1420]/90 to-[#0f1420]/75 pointer-events-none' />
+						<div className='absolute inset-0 z-0 bg-gradient-to-r from-[#1E2025] via-[#1E2025]/90 to-[#1E2025]/75 pointer-events-none' />
 
 						<div className='relative z-10 grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 p-6 sm:p-10'>
 							{/* Precio y acción */}

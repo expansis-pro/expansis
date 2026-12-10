@@ -246,7 +246,7 @@ Quedo atento a la evaluación técnica.`;
                     value={formData.name}
                     onChange={handleChange}
                     placeholder="Ej. Rodrigo Silva"
-                    className="w-full bg-[#07090e] border border-white/15 px-4 py-3 text-sm text-white placeholder-zinc-600 focus:outline-none focus:border-primario rounded-none"
+                    className="w-full bg-[#111317] border border-white/15 px-4 py-3 text-sm text-white placeholder-zinc-600 focus:outline-none focus:border-primario rounded-none"
                 />
             </div>
 
@@ -260,7 +260,7 @@ Quedo atento a la evaluación técnica.`;
                     value={formData.company}
                     onChange={handleChange}
                     placeholder="Ej. Constructora Andina SpA"
-                    className="w-full bg-[#07090e] border border-white/15 px-4 py-3 text-sm text-white placeholder-zinc-600 focus:outline-none focus:border-primario rounded-none"
+                    className="w-full bg-[#111317] border border-white/15 px-4 py-3 text-sm text-white placeholder-zinc-600 focus:outline-none focus:border-primario rounded-none"
                 />
             </div>
 
@@ -274,7 +274,7 @@ Quedo atento a la evaluación técnica.`;
                     value={formData.websiteUrl}
                     onChange={handleChange}
                     placeholder="ej: www.miempresa.cl o @usuario"
-                    className="w-full bg-[#07090e] border border-white/15 px-4 py-3 text-sm text-white placeholder-zinc-600 focus:outline-none focus:border-primario rounded-none"
+                    className="w-full bg-[#111317] border border-white/15 px-4 py-3 text-sm text-white placeholder-zinc-600 focus:outline-none focus:border-primario rounded-none"
                 />
             </div>
 
@@ -287,7 +287,7 @@ Quedo atento a la evaluación técnica.`;
                     required
                     value={formData.currentStatus}
                     onChange={handleChange}
-                    className="w-full bg-[#07090e] border border-white/15 px-4 py-3 text-sm text-white focus:outline-none focus:border-primario rounded-none"
+                    className="w-full bg-[#111317] border border-white/15 px-4 py-3 text-sm text-white focus:outline-none focus:border-primario rounded-none"
                 >
                     <option value="">Selecciona una opción...</option>
                     <option value="Sin web (desde cero)">No tenemos web (desde cero)</option>
@@ -309,7 +309,7 @@ Quedo atento a la evaluación técnica.`;
                         value={formData.email}
                         onChange={handleChange}
                         placeholder="contacto@empresa.cl"
-                        className="w-full bg-[#07090e] border border-white/15 px-4 py-3 text-sm text-white placeholder-zinc-600 focus:outline-none focus:border-primario rounded-none"
+                        className="w-full bg-[#111317] border border-white/15 px-4 py-3 text-sm text-white placeholder-zinc-600 focus:outline-none focus:border-primario rounded-none"
                     />
                 </div>
                 <div>
@@ -323,7 +323,7 @@ Quedo atento a la evaluación técnica.`;
                         value={formData.phone}
                         onChange={handleChange}
                         placeholder="+56 9 8765 4321"
-                        className="w-full bg-[#07090e] border border-white/15 px-4 py-3 text-sm text-white placeholder-zinc-600 focus:outline-none focus:border-primario rounded-none"
+                        className="w-full bg-[#111317] border border-white/15 px-4 py-3 text-sm text-white placeholder-zinc-600 focus:outline-none focus:border-primario rounded-none"
                     />
                 </div>
             </div>
@@ -350,7 +350,7 @@ Quedo atento a la evaluación técnica.`;
                                     value={solution.title}
                                     checked={isChecked}
                                     onChange={handleChange}
-                                    className="mt-0.5 rounded-none accent-[#ff5c00]"
+                                    className="mt-0.5 rounded-none accent-[#D96B27]"
                                 />
                                 <span className="text-xs font-sans font-light leading-snug">
                                     {solution.title}
@@ -372,7 +372,7 @@ Quedo atento a la evaluación técnica.`;
                     value={formData.message}
                     onChange={handleChange}
                     placeholder="Describe los requerimientos principales, etapa de tu negocio o plazos estimados..."
-                    className="w-full bg-[#07090e] border border-white/15 px-4 py-3 text-sm text-white placeholder-zinc-600 focus:outline-none focus:border-primario rounded-none resize-none"
+                    className="w-full bg-[#111317] border border-white/15 px-4 py-3 text-sm text-white placeholder-zinc-600 focus:outline-none focus:border-primario rounded-none resize-none"
                 />
             </div>
 

@@ -15,7 +15,7 @@ export default function BlogPage() {
     const posts = getPublishedPosts().map(toPostSummary);
 
     return (
-        <main className="min-h-screen bg-[#07090e] text-white pt-32 pb-24 border-b border-white/10">
+        <main className="min-h-screen bg-[#111317] text-white pt-32 pb-24 border-b border-white/10">
             <div className="container-pro max-w-6xl mx-auto px-4">
                 <div className="mb-16 pb-8 border-b border-white/10">
                     <span className="font-mono text-xs uppercase tracking-[0.25em] text-primario block mb-2">

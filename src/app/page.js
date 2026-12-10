@@ -12,6 +12,7 @@ import HeroAnimation from '@/components/HeroAnimation';
 import EcosystemFlow from '@/components/EcosystemFlow';
 import EcosystemPricing from '@/components/EcosystemPricing';
 import HomeSolutionsFinder from '@/components/HomeSolutionsFinder';
+import Isotipo from '@/components/Isotipo';
 
 export const metadata = {
     title: "Expansis Pro | Canales Digitales y Performance en Chile",
@@ -38,7 +39,7 @@ export default function Home() {
     return (
         <>
             {/* --- 1. HERO SECTION CON VIDEO DE FONDO --- */}
-            <section id="home" className="relative h-[85vh] min-h-[620px] flex items-center justify-start md:justify-center overflow-hidden bg-[#07090e] px-6 border-b border-white/10">
+            <section id="home" className="relative h-[85vh] min-h-[620px] flex items-center justify-start md:justify-center overflow-hidden bg-[#111317] px-6 border-b border-white/10">
                 <video
                     autoPlay
                     loop
@@ -52,12 +53,12 @@ export default function Home() {
                 </video>
 
                 {/* Filtro lineal sutil en lugar de degradado radial */}
-                <div className="absolute inset-0 z-10 bg-gradient-to-b from-[#07090e]/40 via-[#07090e]/70 to-[#07090e]"></div>
+                <div className="absolute inset-0 z-10 bg-gradient-to-b from-[#111317]/40 via-[#111317]/70 to-[#111317]"></div>
 
                 <div className="relative z-20 max-w-5xl md:mx-auto w-full">
                     <HeroAnimation>
-                        <div className="flex items-center gap-2 mb-6">
-                            <span className="w-2 h-2 bg-primario animate-pulse" />
+                        <div className="flex items-center gap-3 mb-6">
+                            <Isotipo className="w-3.5 h-auto shrink-0" />
                             <span className="font-mono text-xs uppercase tracking-[0.25em] text-zinc-300">
                                 SISTEMA INTEGRAL DE ADQUISICIÓN &amp; DESARROLLO WEB
                             </span>

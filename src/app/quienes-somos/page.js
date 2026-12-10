@@ -26,7 +26,7 @@ export default function QuienesSomosPage() {
     const canonicalUrl = `${baseUrl}/quienes-somos`;
 
     return (
-        <main className="min-h-screen bg-[#07090e] text-white">
+        <main className="min-h-screen bg-[#111317] text-white">
             {/* Schema de AboutPage + Datos de Autoridad del Fundador */}
             <script
                 type="application/ld+json"
@@ -75,9 +75,9 @@ export default function QuienesSomosPage() {
             />
 
             {/* --- 2. PERFIL DEL FUNDADOR (GRILLA SWISS MODULAR) --- */}
-            <section id="about-founder" className="py-24 bg-[#0a0d14] border-b border-white/10">
+            <section id="about-founder" className="py-24 bg-[#15171B] border-b border-white/10">
                 <div className="container-pro max-w-6xl mx-auto px-4">
-                    <div className="grid grid-cols-1 lg:grid-cols-12 border border-white/15 bg-[#0d121d]">
+                    <div className="grid grid-cols-1 lg:grid-cols-12 border border-white/15 bg-[#1A1C21]">
 
                         {/* Contenido / Biografía (7 columnas) */}
                         <div className="lg:col-span-7 p-8 sm:p-12 lg:p-16 flex flex-col justify-between order-2 lg:order-1">
@@ -132,7 +132,7 @@ export default function QuienesSomosPage() {
                             </div>
                         </div>
 
-                        <div className="lg:col-span-5 relative min-h-[360px] lg:min-h-full border-b lg:border-b-0 lg:border-l border-white/15 bg-[#090d15] order-1 lg:order-2">
+                        <div className="lg:col-span-5 relative min-h-[360px] lg:min-h-full border-b lg:border-b-0 lg:border-l border-white/15 bg-[#15171B] order-1 lg:order-2">
                             <img
                                 src="/assets/images/Profile_Img_Expansis.webp"
                                 alt="Foto de perfil de Gonzalo Lobos, fundador de Expansis Pro"
@@ -151,7 +151,7 @@ export default function QuienesSomosPage() {
             </section>
 
             {/* --- 3. NUESTRA FILOSOFÍA (MISIÓN & VISIÓN MODULAR) --- */}
-            <section id="philosophy" className="py-24 bg-[#080b11] border-b border-white/10">
+            <section id="philosophy" className="py-24 bg-[#15171B] border-b border-white/10">
                 <div className="container-pro max-w-6xl mx-auto px-4">
 
                     <div className="mb-14 pb-6 border-b border-white/10 flex flex-col md:flex-row md:items-end justify-between gap-4">
@@ -168,7 +168,7 @@ export default function QuienesSomosPage() {
                         </span>
                     </div>
 
-                    <div className="grid grid-cols-1 md:grid-cols-2 border border-white/15 divide-y md:divide-y-0 md:divide-x divide-white/15 bg-[#0f1420]">
+                    <div className="grid grid-cols-1 md:grid-cols-2 border border-white/15 divide-y md:divide-y-0 md:divide-x divide-white/15 bg-[#1E2025]">
 
                         {/* Misión */}
                         <div className="p-8 sm:p-12 flex flex-col justify-between">
@@ -227,13 +227,13 @@ export default function QuienesSomosPage() {
             </section>
 
             {/* --- 4. PROPÓSITO ORGANIZACIONAL (ESTILO EDITORIAL 50/50) --- */}
-            <section id="agency-purpose" className="py-24 bg-[#0a0d14] border-b border-white/10">
+            <section id="agency-purpose" className="py-24 bg-[#15171B] border-b border-white/10">
                 <div className="container-pro max-w-6xl mx-auto px-4">
-                    <div className="grid grid-cols-1 lg:grid-cols-12 border border-white/15 bg-[#0d121d]">
+                    <div className="grid grid-cols-1 lg:grid-cols-12 border border-white/15 bg-[#1A1C21]">
 
 
                         {/* Imagen de Contexto en Propósito */}
-                        <div className="lg:col-span-5 relative min-h-[350px] lg:min-h-full border-b lg:border-b-0 lg:border-r border-white/15 bg-[#090d15]">
+                        <div className="lg:col-span-5 relative min-h-[350px] lg:min-h-full border-b lg:border-b-0 lg:border-r border-white/15 bg-[#15171B]">
                             <img
                                 src="/assets/images/expansisPro_aboutus.webp"
                                 alt="Consultoría estratégica y diseño de ecosistemas digitales en Expansis Pro"

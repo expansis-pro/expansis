@@ -17,7 +17,7 @@ const plain = (t = '') => t.replace(/\*+/g, '').trim();
 
 export default function FaqsPage() {
     return (
-        <main className="min-h-screen bg-[#07090e] text-white">
+        <main className="min-h-screen bg-[#111317] text-white">
             <JsonLd
                 id="faq-jsonld"
                 type="FAQPage"
