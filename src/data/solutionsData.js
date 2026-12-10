@@ -37,7 +37,7 @@ export const solutionsData = [
         heroText: "Una página rápida y bien presentada, con tu marca ordenada desde el primer día. Si no tienes logo en vector, colores ni tipografías definidas, el Kit de Identidad va incluido. Cuando quieras más consultas, sumas la gestión de Google o Meta Ads.",
         seo: {
             title: "Página Web One-Page para Profesionales y Pymes | Expansis Pro",
-            description: "Web One-Page en React con kit de identidad, WhatsApp, SEO básico y medición en GA4 para profesionales y pymes en Chile. Desde $550.000 + IVA."
+            description: "Web One-Page en React con kit de identidad, WhatsApp, SEO básico y medición en GA4 para profesionales y pymes en Chile. Desde $650.000 + IVA."
         },
         painPoints: [
             {
@@ -54,7 +54,7 @@ export const solutionsData = [
             }
         ],
         pricing: {
-            setup: "$550.000 + IVA",
+            setup: "$650.000 + IVA",
             setupShort: "Pago único · incluye tu marca",
             monthly: gestionMensual("$60.000")
         },
