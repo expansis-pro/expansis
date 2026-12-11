@@ -13,6 +13,7 @@ import EcosystemFlow from '@/components/EcosystemFlow';
 import EcosystemPricing from '@/components/EcosystemPricing';
 import HomeSolutionsFinder from '@/components/HomeSolutionsFinder';
 import Isotipo from '@/components/Isotipo';
+import VideoModalButton from '@/components/VideoModalButton';
 
 export const metadata = {
     title: "Expansis Pro | Canales Digitales y Performance en Chile",
@@ -83,14 +84,17 @@ export default function Home() {
                                 Soluciones →
                             </CtaButton>
 
-                            <CtaButton
-                                scrollTo="ecosystem-flow"
-                                variant="secondary"
-                                category="Home"
-                                label="Boton Ver Metodologia"
+                            <VideoModalButton
+                                vimeoId="1254452115"
+                                poster="/assets/images/video-corporativo-poster.webp"
+                                title="Expansis Pro: hacemos crecer tu negocio, escalón por escalón"
+                                trackName="corporativo_home"
                             >
-                                Flujo de Trabajo →
-                            </CtaButton>
+                                <svg width="10" height="12" viewBox="0 0 10 12" aria-hidden="true" className="shrink-0">
+                                    <path d="M0 0 L10 6 L0 12 Z" fill="currentColor" />
+                                </svg>
+                                Ver video · 1:20
+                            </VideoModalButton>
                         </div>
                     </HeroAnimation>
                 </div>
