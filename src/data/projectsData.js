@@ -3,7 +3,7 @@ export const projectsData = [
         id: "2v-express",
         category: "Branding & Desarrollo Web",
         title: "2V Express",
-        sector: "Logística Internacional & Courier",
+        sector: "Compra de Excedentes & Liquidación de Stock",
         image: "/assets/images/2VExpress-web.webp",
         description: "Desarrollo integral de <strong>identidad corporativa y ecosistema digital</strong> para una empresa especializada en el retiro de excedentes. El proyecto abarcó desde la definición estratégica de marca (branding) hasta la habilitación técnica de canales de comunicación profesional y una plataforma web de alta autoridad, garantizando coherencia operativa en cada punto de contacto.",
         results: [
